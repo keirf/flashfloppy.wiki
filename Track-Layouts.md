@@ -5,6 +5,7 @@
 - Ensoniq (ASR, TS, etc)
 - Fluke (9100)
 - General Music (S2, S3, S2R)
+- IBM 3174
 - Kaypro
 - Memotech
 - MSX
