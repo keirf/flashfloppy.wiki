@@ -197,6 +197,27 @@ FF.CFG: `motor-delay = 200`. Note that a standard Gotek needs a
 motor signal. This is an alternative to the extra external circuitry
 described in the previous paragraph.
 
+#### 180k Disk Images [v3.x only]
+
+If the PCW determines that the Gotek is an 80-cylinder (80c) drive, it will
+support 40c disk images by *double-stepping* the drive heads
+to move between tracks. This is because 40c disks have their
+tracks twice as far apart as on 80c disks. The effect on Gotek
+is that 180k DSK files will give disk errors, as the double steps will
+skip every other track in the disk image!
+
+There are two possible solutions:
+- **Convert to HFE**: Using the HxCFloppyEmulator software, *Load* the DSK
+image, then in *SD HxC Floppy Emulator settings* tick the *Double Step* box.
+Now *Export* your DSK image as an *HFE file*. The resulting HFE file
+is flagged to expect double-step behaviour.
+- **Track-Double the DSK**: A script is provided to double up the tracks in
+your DSK file. The resulting 'fixed' DSK file will respond correctly to
+the PCW's double-step behaviour.
+```
+# python scripts/edsk_double_step.py my.dsk my_fixed.dsk
+```
+
 ## Amstrad PPC
 
 Although IBM PC compatible, the Amstrad PPC (Portable PC) series uses
