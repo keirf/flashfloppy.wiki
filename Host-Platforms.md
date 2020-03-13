@@ -5,6 +5,7 @@
 - [Acorn BBC Micro](#acorn-bbc-micro)
 - [Amstrad CPC](#amstrad-cpc)
 - [Amstrad PCW](#amstrad-pcw)
+- [Amstrad PPC](#amstrad-ppc)
 - [Atari ST](#atari-st)
 - [Commodore Amiga](#commodore-amiga)
 - [DEC](#dec)
@@ -196,6 +197,16 @@ FF.CFG: `motor-delay = 200`. Note that a standard Gotek needs a
 motor signal. This is an alternative to the extra external circuitry
 described in the previous paragraph.
 
+## Amstrad PPC
+
+Although IBM PC compatible, the Amstrad PPC (Portable PC) series uses
+the Shugart floppy interface, and thus require a jumper at position
+**S0** only.
+
+If you find that large file writes, and disk copies, to the Gotek drive
+cause "*Not Ready*" errors, then you should add `write-drain=eot` to
+your FF.CFG file ([#320](/keirf/FlashFloppy/issues/320)).
+
 ## Atari ST
 
 No special configuration is required. Interface is Shugart (the default) and
@@ -364,11 +375,6 @@ configured in FlashFloppy:
   * Specify via FF.CFG: `interface = ibmpc`
 * Strap select-line jumper S1 at the rear of the Gotek
   * S0, S2, MO should all be left open
-
-Please note that some IBM PC clones, although software compatible, use
-the Shugart interface for their floppy drives. These typically require
-a jumper at S0 only. Known models this affects include:
-* Amstrad PPC512, PPC640
 
 ## Korg
 

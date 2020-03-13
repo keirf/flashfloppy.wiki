@@ -84,10 +84,16 @@ Default values are marked by asterisk.
   - Useful on some old hardware (eg. CP/M systems)
 
 - **track-change** = instant* | realtime
-  - Rotational offset of data after a track change
+  - Rotational movement of disk during a track change
   - **instant**: No rotation during track change
-  - **realtime**: Emulate rotation of disk while track is changing
+  - **realtime**: Disk rotates in real time while track is changing
 
+- **write-drain** = instant* | realtime | eot **[v3.x]**
+  - Rotational movement of disk while draining a write to Flash
+  - **instant**: No rotation
+  - **realtime**: Disk rotates in real time during drain activity
+  - **eot**: Disk rotates to (near) end of track
+  
 - **index-suppression** = yes* | no
   - Are index pulses suppressed when RDATA and WDATA inactive?
   - Older systems may depend on constant index pulses (eg. BBC Micro)
@@ -226,8 +232,11 @@ Default values are marked by asterisk.
   - N=0: always off
   - N=255: always on
 
-- **display-on-activity** = yes* | no
+- **display-on-activity** = yes* | sel | no
   - Automatically switch LCD/OLED display on when there is drive activity
+  - **yes**: Trigger on track changes and disk writes
+  - **sel**: Trigger on drive select **[v3.x]**
+  - **no**: No automatic trigger
 
 - **display-scroll-rate** = 100-65535 (200*)
   - LCD/OLED long filename scroll rate (ms per update)
