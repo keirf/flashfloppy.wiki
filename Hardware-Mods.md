@@ -255,10 +255,9 @@ Gotek users should therefore skip this section.
 
 ### Gotek Bug Fixes
 
-- **PB2 (BOOT1):** The original Gotek layout leaves pin PB2 unconnected.
-Strictly it is required to be tied LOW for firmware programming, and
-thus any Enhanced Gotek board is highly recommended to: **Connect PB2 to
-VSS (GND)**.
+- **NRST**: Remove the 4k7 pull-up.
+- **BOOT0:** Connect BOOT0 to VSS (GND) via a 10k pull-down.
+- **PB2 (BOOT1):** Connect PB2 to VSS (GND).
 - **Output buffer:** The original Gotek uses a 74HC04 to buffer the
 outputs of the STM32. Strictly speaking it is out of spec to power the
 HC04 with 5V while driving its inputs at 3.3V. Hence it is recommended to:
