@@ -453,6 +453,8 @@ directly as follows:
 Roland synths typically work out of the box with no special configuration
 required in FF.CFG, and a jumper at position S0 only at the rear of the Gotek.
 
+**E-96**: Requires `pin02 = dens` in FF.CFG.
+
 **G-1000 Arranger**: Jumper at position **S1** only.
 
 **MT-120:** This synth is reported to require jumpers at **S0** and
