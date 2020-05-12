@@ -60,32 +60,54 @@ B to a PC-compatible floppy header.
 
 ## Acorn Archimedes
 
-Some later models, A5000 onward, use index pulses to determine
-whether a disk is inserted in the drive. If you are seeing spurious
-"drive empty" messages then add the following to FF.CFG:
-```
-index-suppression = no
-```
-
-Some HD-capable models after the A5000 (eg A3020) use
-PC-compatible drives. These require the drive-select jumper at
-position **S1**, and `interface = ibmpc` in FF.CFG.
-
 To use ADFS D/E/F sector images, which usually have suffix ADF, you
 must explicitly configure the host type in FF.CFG as Amiga sector
 images share the same suffix:
-```
-host = acorn
-```
+
+`host = acorn`
 
 Some ADF images may not be exactly the correct size (usually 800kB or
 1.6MB) and thus not be detected as valid by FlashFloppy. These can be
-modified to the exact correct size using the `dd` utility on Mac or
+modified to the exact correct size using the dd utility on Mac or
 Linux. For example, for an 800kB image:
+
 ```
 # dd if=/dev/zero of=fixed.adf bs=5120 count=160
 # dd if=bad.adf of=fixed.adf bs=5120 count=160 conv=notrunc
 ```
+
+#### Early Models: A3xx/A4xx/A3000/R140/A540/R2xx
+
+Note that on A3xx/A4xx/R140 models the orientation of the IDC
+connector is flipped 180 degrees on the motherboard (Pin 1 becomes Pin
+34, Pin 2 becomes 33 etc.) so will require a standard cable to be
+turned over.  A3000/A540/R2xx models have standard orientation.
+
+These use WDC-177x controlled double density drives for up to 800kB
+capacities so use:
+
+`interface = shugart`
+
+The A3xx/A4xx models drive pin 1 so to avoid 'Drive Empty' messages
+and damaging the IC29 line driver they require pin 1 (Disc Eject)
+to be disconnected, either on the cable or on the Gotek since
+the standard Gotek grounds this signal along with the rest of the odd
+pins.
+
+A3xx/1, A4xx/1 & R140 models have the same issue which can
+alternatively be deactivated by removing LK9 jumper if it is fitted.
+
+#### Later Models: A5000/A4 Laptop/A3010/A3020/A4000
+
+These use PC-compatible HD drives for 1.6Mb capacities and require the
+drive-select jumper at position **S1**, and `interface = ibmpc` in
+FF.CFG.
+
+Also these models may use index pulses to determine whether a disk is
+inserted in the drive. If you are seeing spurious "Drive Empty"
+messages then add the following to FF.CFG:
+
+`index-suppression = no`
 
 ## Acorn BBC Micro
 
