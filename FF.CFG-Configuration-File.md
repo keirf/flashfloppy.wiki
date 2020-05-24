@@ -7,18 +7,18 @@ the examples/ subfolder of the FlashFloppy distribution.
 **NOTE:** If FF/ exists, FF.CFG must reside there, as the
 root folder isn't searched.
 
-## Defaults
+## Resetting to "Factory Default" Configuration
 
-Out of the box, FlashFloppy loads the default values described in the
-Options list, below. When these are modified by values in FF.CFG they
+Out of the box, FlashFloppy uses the default values described in the
+[Options list](#options). When these are modified by values in FF.CFG they
 are recorded into the Gotek's Flash memory and become the new default
 values when the drive is next powered on.
 
-If you wish to return to 'factory defaults', press the Prev and Next
+If you wish to return to "factory defaults", press the Prev and Next
 buttons (or Select, or the rotary encoder, if you have them) for three
-seconds with no USB stick inserted. The display will show "RST" or
-"Reset Flash Configuration", and FlashFloppy will return to factory
-defaults when the buttons are released.
+seconds with no USB stick inserted. The display will show *RST* or
+*Reset Flash Configuration*: Factory defaults are restored when the
+buttons are released.
 
 ## Options
 

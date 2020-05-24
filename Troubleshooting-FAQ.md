@@ -35,6 +35,14 @@ inserted upside down, or because of a non-standard connector (eg
 Amstrad CPC, Spectrum +3). Either way you fed 12 volts to the
 Gotek. It usually survives, but USB sticks are instantly killed.
 
+- **I've tried everything! FlashFloppy isn't working right!**
+  - You may want to [raise an issue][issue-tracker] to receive further help.
+Things to try first:
+       1. Ensure you are running an up-to-date version of FlashFloppy.
+       2. Carefully check your FF.CFG file.
+       3. Reset the Gotek to [Factory Defaults](FF.CFG-Configuration-File#resetting-to-factory-default-configuration).
+       4. Try a different USB drive.
+
 ## OLED Displays
 
 - **My OLED display shows garbage**  
