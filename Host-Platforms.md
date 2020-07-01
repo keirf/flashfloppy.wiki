@@ -31,6 +31,7 @@
 - [Roland](#roland)
 - [Sequential Circuits Prophet 3000](#sequential-circuits-prophet-3000)
 - [Yamaha DX7II-FD](#yamaha-dx7ii-fd)
+- [Yamaha SY99](#yamaha-sy99)
 
 ## General Notes
 
@@ -196,11 +197,11 @@ ignored.
 
 ## Amstrad PCW
 
-PCW uses a non-standard 26-pin header as described [here
+PCW uses a 26-pin header with integrated power as described [here
 (CPCWiki)][shugart-26], requiring an adapter to connect to the Gotek
-34-pin header. Please note that this is **NOT** the same as the CPC
-26-pin header, and if you use a CPC-compatible adapter or cable you
-may damage your Gotek or your PCW!
+34-pin header plus power. Please note that this is **NOT** the same as
+the CPC 26-pin header, and if you use a CPC-compatible adapter or
+cable you may damage your Gotek or your PCW!
 
 #### Fixing Boot-Time Hangs
 
@@ -602,6 +603,12 @@ chgrst = pa14
 ```
 
 Please note that this feature is supported only in FlashFloppy v3.x releases.
+
+## Yamaha SY99
+
+Uses a 26-pin connector with integrated power, for which you will need
+an adapter to convert to 34-pin plus power. Jumpers are then required
+at MO and JC.
 
 [a1200_mod]: https://www.youtube.com/watch?v=G6fYOjTYvXM
 [amiga_cable]: https://www.ebay.co.uk/itm/272363110859
