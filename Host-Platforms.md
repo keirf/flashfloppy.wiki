@@ -390,6 +390,8 @@ configuration in FF.CFG to recognise IMG files correctly:
 host = gem
 ```
 
+**GEM WS1:** Requires jumpers at **S0** and **JC**. Supports 720kB disk images.
+
 ## IBM 3174
 
 IBM 3174 establishment controllers require the following options in FF.CFG:
