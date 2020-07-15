@@ -1,7 +1,7 @@
 ## Latest Releases
 
 - **v2.14 (Stable)**: [(Download)][v2.14-zip] [(Notes)][v2.14-notes]
-- **v3.13a (Experimental)**: [(Download)][v3.13a-zip] [(Notes)][v3.13a-notes]
+- **v3.14a (Experimental)**: [(Download)][v3.14a-zip] [(Notes)][v3.14a-notes]
 
 1. [**Download**][v2.14-zip] the ZIP file
 2. [**Program**](Firmware-Programming) a brand new
@@ -32,6 +32,7 @@ provide test feedback!
 ## Selected Old Releases
 
 ### v3
+- **v3.13a**: [(Download)][v3.13a-zip] [(Notes)][v3.13a-notes]
 - **v3.12a**: [(Download)][v3.12a-zip] [(Notes)][v3.12a-notes]
 - **v3.11a**: [(Download)][v3.11a-zip] [(Notes)][v3.11a-notes]
 - **v3.9a**: [(Download)][v3.9a-zip] [(Notes)][v3.9a-notes]
@@ -80,6 +81,9 @@ provide test feedback!
 - **v0.7.4a**: [(Download)][v0.7.4a-zip]
 
 You can also browse through all available releases [here][all].
+
+[v3.14a-zip]: https://github.com/keirf/FlashFloppy/releases/download/v3.14a/flashfloppy-v3.14a.zip
+[v3.14a-notes]: https://github.com/keirf/FlashFloppy/releases/tag/v3.14a
 
 [v3.13a-zip]: https://github.com/keirf/FlashFloppy/releases/download/v3.13a/flashfloppy-v3.13a.zip
 [v3.13a-notes]: https://github.com/keirf/FlashFloppy/releases/tag/v3.13a
