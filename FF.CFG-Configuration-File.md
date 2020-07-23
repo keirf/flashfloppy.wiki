@@ -88,7 +88,7 @@ Default values are marked by asterisk.
   - **instant**: No rotation during track change
   - **realtime**: Disk rotates in real time while track is changing
 
-- **write-drain** = instant* | realtime | eot **[v3.x]**
+- **write-drain** = instant* | realtime | eot
   - Rotational movement of disk while draining a write to Flash
   - **instant**: No rotation
   - **realtime**: Disk rotates in real time during drain activity
@@ -110,7 +110,7 @@ Default values are marked by asterisk.
     motor emulation, and this option can be safely left at its default.
   - If correct emulation is required, 200 is a sensible starting value.
 
-- **chgrst** = step* | pa14 | delay-N **[v3.x]**
+- **chgrst** = step* | pa14 | delay-N
   - Select action which causes the Disk Changed (DSKCHG) signal to reset
   - **step**: Step command received
   - **pa14**: Disk Change Reset signal (eg. pin 1 on some old Sony drives)
@@ -127,7 +127,7 @@ Default values are marked by asterisk.
 - **image-on-startup** = last* | static | init
   - Which image (or folder) is selected at startup
   - **last**: Last-selected item at power off (recorded in IMAGE_A.CFG)
-  - **static**: Static pathname specified in IMAGE_A.CFG **[v3.x: INIT_A.CFG]**
+  - **static**: Static pathname specified in INIT_A.CFG **[v2.x: IMAGE_A.CFG]**
   - **init**: First item in root folder
 
 - **display-probe-ms** = 0-65535 (2000*)
@@ -201,7 +201,7 @@ Default values are marked by asterisk.
     - **-narrow[er]**: OLED view is restricted to Gotek display cutout
       - **-narrow**: 18 characters of 6x13 font
       - **-narrower**: 16 characters of 6x13 font
-  - **-ztech**: ZHONGJY_TECH 2.23" 128x32 SSD1305 OLED display **[v3.x]**
+  - **-ztech**: ZHONGJY_TECH 2.23" 128x32 SSD1305 OLED display
       - Must be explicitly configured as cannot be automatically detected
 
 - **oled-font** = 6x13* | 8x16
@@ -213,7 +213,7 @@ Default values are marked by asterisk.
 - **oled-contrast** = 0-255 (143*)
   - OLED contrast/brightness
 
-- **display-order** = default* | list-of-rows **[v3.x]**
+- **display-order** = default* | list-of-rows
   - Text row ordering (and height) on LCD/OLED displays
   - Comma-separated list, one entry per LCD/OLED row, top to bottom
   - Each list item is a digit plus optional height modifier: *[content-row][height]*
@@ -235,7 +235,7 @@ Default values are marked by asterisk.
 - **display-on-activity** = yes* | sel | no
   - Automatically switch LCD/OLED display on when there is drive activity
   - **yes**: Trigger on track changes and disk writes
-  - **sel**: Trigger on drive select **[v3.x]**
+  - **sel**: Trigger on drive select
   - **no**: No automatic trigger
 
 - **display-scroll-rate** = 100-65535 (200*)

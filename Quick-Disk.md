@@ -1,6 +1,4 @@
 
-**[v3.x Releases Only]**
-
 FlashFloppy features an alternative firmware emulating the 2.8-inch
 "Quick Disk" drive, used in a wide range of 80s synthesizers
 by companies such as Akai, Korg and Roland.

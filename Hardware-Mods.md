@@ -125,8 +125,7 @@ configuration in [FF.CFG][ffcfg] to avoid a mangled display output:
 FlashFloppy supports On Screen Display via the
 [FF OSD hardware project](https://github.com/keirf/FF_OSD/wiki). FF OSD
 is connected in the same way as an OLED display. Indeed it can be connected
-*alongside* an existing OLED display giving you two simultaneous displays
-**[v3.x only: see the FF OSD wiki]**.
+*alongside* an existing OLED display giving you two simultaneous displays.
 
 ![Amiga OSD](assets/osd_amiga.jpg)
 
@@ -206,8 +205,6 @@ The other end of this wire is soldered to pin 16 of the floppy header. A
 ![Motor attachment bottom](assets/motor_bottom.jpg)
 
 ## Disk Change Reset
-
-**[v3.x Releases Only]**
 
 Although most drives reset their Disk Changed signal on receipt of a Step
 command, some older drives have an explicit Reset signal (eg. on pin 1 of

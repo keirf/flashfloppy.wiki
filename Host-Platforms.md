@@ -220,7 +220,7 @@ FF.CFG: `motor-delay = 200`. Note that a standard Gotek needs a
 motor signal. This is an alternative to the extra external circuitry
 described in the previous paragraph.
 
-#### 180k Disk Images [v3.x only]
+#### 180k Disk Images
 
 If the PCW determines that the Gotek is an 80-cylinder (80c) drive, it will
 support 40c disk images by *double-stepping* the drive heads
@@ -603,8 +603,6 @@ It also requires the following line in FF.CFG:
 ```
 chgrst = pa14
 ```
-
-Please note that this feature is supported only in FlashFloppy v3.x releases.
 
 ## Yamaha SY99
 

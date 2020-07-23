@@ -1,9 +1,12 @@
 ## Latest Releases
 
-- **v2.14 (Stable)**: [(Download)][v2.14-zip] [(Notes)][v2.14-notes]
+- **v3.15 (Stable)**: [(Download)][v3.15-zip] [(Notes)][v3.15-notes]
+- *Next Experimental release series TBA*
+<!--
 - **v3.14a (Experimental)**: [(Download)][v3.14a-zip] [(Notes)][v3.14a-notes]
+-->
 
-1. [**Download**][v2.14-zip] the ZIP file
+1. [**Download**][v3.15-zip] the ZIP file
 2. [**Program**](Firmware-Programming) a brand new
    [Gotek](Gotek-Compatibility); or
 3. [**Update**](Firmware-Update) an existing install
@@ -19,6 +22,7 @@ and community management.
 If you would like to **support FlashFloppy's development**, please see
 the [**Donations page**](Donations).
 
+<!--
 ## Stable vs Experimental
 
 - v2.x release series is well tested and has sufficient features for the
@@ -28,10 +32,20 @@ features and design changes.
 
 Use v3.x if you need or love the latest features, or you would like to
 provide test feedback!
+-->
 
 ## Selected Old Releases
 
-### v3
+### Stable
+- **v2.14**: [(Download)][v2.14-zip] [(Notes)][v2.14-notes]
+- **v2.13**: [(Download)][v2.13-zip] [(Notes)][v2.13-notes]
+- **v2.12**: [(Download)][v2.12-zip] [(Notes)][v2.12-notes]
+- **v1.2**: [(Download)][v1.2-zip] [(Notes)][v1.2-notes]
+- **v1.1**: [(Download)][v1.1-zip] [(Notes)][v1.1-notes]
+- **v1.0**: [(Download)][v1.0-zip] [(Notes)][v1.0-notes]
+
+### v3 Development
+- **v3.14a**: [(Download)][v3.14a-zip] [(Notes)][v3.14a-notes]
 - **v3.13a**: [(Download)][v3.13a-zip] [(Notes)][v3.13a-notes]
 - **v3.12a**: [(Download)][v3.12a-zip] [(Notes)][v3.12a-notes]
 - **v3.11a**: [(Download)][v3.11a-zip] [(Notes)][v3.11a-notes]
@@ -45,9 +59,7 @@ provide test feedback!
 - **v3.1a**: [(Download)][v3.1a-zip] [(Notes)][v3.1a-notes]
 - **v3.0a**: [(Download)][v3.0a-zip] [(Notes)][v3.0a-notes]
 
-### v2
-- **v2.13**: [(Download)][v2.13-zip] [(Notes)][v2.13-notes]
-- **v2.12**: [(Download)][v2.12-zip] [(Notes)][v2.12-notes]
+### v2 Development
 - **v2.10a**: [(Download)][v2.10a-zip] [(Notes)][v2.10a-notes]
 - **v2.8a**: [(Download)][v2.8a-zip] [(Notes)][v2.8a-notes]
 - **v2.7a**: [(Download)][v2.7a-zip] [(Notes)][v2.7a-notes]
@@ -55,11 +67,6 @@ provide test feedback!
 - **v2.4a**: [(Download)][v2.4a-zip] [(Notes)][v2.4a-notes]
 - **v2.1a**: [(Download)][v2.1a-zip] [(Notes)][v2.1a-notes]
 - **v2.0a**: [(Download)][v2.0a-zip] [(Notes)][v2.0a-notes]
-
-### v1
-- **v1.2**: [(Download)][v1.2-zip] [(Notes)][v1.2-notes]
-- **v1.1**: [(Download)][v1.1-zip] [(Notes)][v1.1-notes]
-- **v1.0**: [(Download)][v1.0-zip] [(Notes)][v1.0-notes]
 
 ### Older
 - **v0.15**: [(Download)][v0.15-zip] [(Notes)][v0.15-notes]
@@ -81,6 +88,9 @@ provide test feedback!
 - **v0.7.4a**: [(Download)][v0.7.4a-zip]
 
 You can also browse through all available releases [here][all].
+
+[v3.15-zip]: https://github.com/keirf/FlashFloppy/releases/download/v3.15/flashfloppy-v3.15.zip
+[v3.15-notes]: https://github.com/keirf/FlashFloppy/releases/tag/v3.15
 
 [v3.14a-zip]: https://github.com/keirf/FlashFloppy/releases/download/v3.14a/flashfloppy-v3.14a.zip
 [v3.14a-notes]: https://github.com/keirf/FlashFloppy/releases/tag/v3.14a
