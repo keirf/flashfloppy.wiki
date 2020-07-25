@@ -12,6 +12,7 @@
 - [Dragon](#dragon)
 - [IBM 3174](#ibm-3174)
 - [IBM PC](#ibm-pc)
+- [IBM PS/2](#ibm-ps2)
 - [Memotech](#memotech)
 - [MSX](#msx)
 - [NEC PC-98](#nec-pc-98)
@@ -421,6 +422,18 @@ configured in FlashFloppy:
   * Specify via FF.CFG: `interface = ibmpc`
 * Strap select-line jumper S1 at the rear of the Gotek
   * S0, S2, MO should all be left open
+
+## IBM PS/2
+
+A number of interfaces are used in the various models of PS/2. You may require
+a 40-pin edge to 34-pin IDC adapter.
+
+Take **particular care** with models which feature a 34-pin header (eg
+Model 30): These provide power on pins 3 and 6 which **must be
+disconnected** in your interface cable!
+
+Also note: You may need to ground pin 4 (place a jumper at J5) for the
+Gotek to be detected as a High Density drive.
 
 ## Korg
 
