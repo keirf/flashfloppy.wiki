@@ -1,12 +1,12 @@
 ## Latest Releases
 
-- **v3.15 (Stable)**: [(Download)][v3.15-zip] [(Notes)][v3.15-notes]
+- **v3.16 (Stable)**: [(Download)][v3.16-zip] [(Notes)][v3.16-notes]
 - *Next Experimental release series TBA*
 <!--
 - **v3.14a (Experimental)**: [(Download)][v3.14a-zip] [(Notes)][v3.14a-notes]
 -->
 
-1. [**Download**][v3.15-zip] the ZIP file
+1. [**Download**][v3.16-zip] the ZIP file
 2. [**Program**](Firmware-Programming) a brand new
    [Gotek](Gotek-Compatibility); or
 3. [**Update**](Firmware-Update) an existing install
@@ -37,6 +37,7 @@ provide test feedback!
 ## Selected Old Releases
 
 ### Stable
+- **v3.15**: [(Download)][v3.15-zip] [(Notes)][v3.15-notes]
 - **v2.14**: [(Download)][v2.14-zip] [(Notes)][v2.14-notes]
 - **v2.13**: [(Download)][v2.13-zip] [(Notes)][v2.13-notes]
 - **v2.12**: [(Download)][v2.12-zip] [(Notes)][v2.12-notes]
@@ -88,6 +89,9 @@ provide test feedback!
 - **v0.7.4a**: [(Download)][v0.7.4a-zip]
 
 You can also browse through all available releases [here][all].
+
+[v3.16-zip]: https://github.com/keirf/FlashFloppy/releases/download/v3.16/flashfloppy-v3.16.zip
+[v3.16-notes]: https://github.com/keirf/FlashFloppy/releases/tag/v3.16
 
 [v3.15-zip]: https://github.com/keirf/FlashFloppy/releases/download/v3.15/flashfloppy-v3.15.zip
 [v3.15-notes]: https://github.com/keirf/FlashFloppy/releases/tag/v3.15
