@@ -34,6 +34,9 @@
 - [Yamaha DX7II-FD](#yamaha-dx7ii-fd)
 - [Yamaha SY99](#yamaha-sy99)
 
+**Embedded & Industrial**:
+- [KUKA](#kuka)
+
 ## General Notes
 
 Most systems require Shugart interface (the default) and select line 0
@@ -438,6 +441,12 @@ Gotek to be detected as a High Density drive.
 ## Korg
 
 Korg synths require `host = akai` in FF.CFG for correct IMG layout detection.
+
+## KUKA
+
+KUKA KRC1 uses normal IBM-PC HD drives and PC-format disks. You should place
+jumpers at locations **S1** and **JC** and you can use PC-formatted 1440kB
+IMG files.
 
 ## Kurzweil
 
