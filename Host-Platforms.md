@@ -31,8 +31,7 @@
 - [Kurzweil](#kurzweil)
 - [Roland](#roland)
 - [Sequential Circuits Prophet 3000](#sequential-circuits-prophet-3000)
-- [Yamaha DX7II-FD](#yamaha-dx7ii-fd)
-- [Yamaha SY99](#yamaha-sy99)
+- [Yamaha](#yamaha)
 
 **Embedded & Industrial**:
 - [KUKA](#kuka)
@@ -614,7 +613,9 @@ Requires `host = ti99` in FF.CFG to identify DSK images as V9T9 format.
 These Soviet PDP-11 clones have a modified IBM track format which must
 be explicitly configured via `host = uknc` in FF.CFG.
 
-## Yamaha DX7II-FD
+## Yamaha
+
+#### DX7II-FD
 
 This vintage synthesizer uses an old drive type with an explicit
 Disk Change Reset signal on pin 1 of the ribbon cable. This requires
@@ -626,7 +627,11 @@ It also requires the following line in FF.CFG:
 chgrst = pa14
 ```
 
-## Yamaha SY99
+#### QX5FD
+
+Reported working as a Shugart drive (jumper at S0 only) using HFE image files.
+
+#### SY99
 
 Uses a 26-pin connector with integrated power, for which you will need
 an adapter to convert to 34-pin plus power. Jumpers are then required
