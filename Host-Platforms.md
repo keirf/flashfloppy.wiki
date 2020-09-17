@@ -16,6 +16,7 @@
 - [Memotech](#memotech)
 - [MSX](#msx)
 - [NEC PC-98](#nec-pc-98)
+- [Sharp](#sharp)
 - [Sinclair QL](#sinclair-ql)
 - [Spectrum](#spectrum)
 - [Tandy Color Computer](#tandy-color-computer)
@@ -515,6 +516,13 @@ and note that you require jumpers at locations **MO** and **JC**.
 ## Sequential Circuits Prophet 3000
 
 Requires `host = akai` in FF.CFG for correct IMG layout detection.
+
+## Sharp
+
+**MZ-800:** The [Quick Disk](Quick-Disk)
+version of the FlashFloppy firmware has been tested working. Follow
+the Quick Disk connection and installation instructions,
+and note that you require jumpers at locations **MO** and **JC**.
 
 ## Sinclair QL
 
