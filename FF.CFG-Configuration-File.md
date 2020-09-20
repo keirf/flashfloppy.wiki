@@ -169,6 +169,7 @@ Default values are marked by asterisk.
 - **twobutton-action** = zero* | eject | rotary | rotary-fast | reverse
   - Actions of first two buttons
   - Multiple values can be specified, separated by commas (eg. *rotary,reverse*)
+    - No whitespace allowed between values: Comma only!
   - **zero**: 1: Prev, 2: Next, Both: Slot 0
   - **eject**: 1: Prev, 2: Next, Both: Eject/Insert
   - **rotary**: 1: Up-dir, 2: Select/Eject/Insert, Both: -
@@ -178,6 +179,7 @@ Default values are marked by asterisk.
 - **rotary** = none | quarter | half | full* | trackball | buttons | reverse
   - Type of input sensor at the rotary-encoder inputs (pins PC10 and PC11)
   - Multiple values can be specified, separated by commas (eg. *half,reverse*)
+    - No whitespace allowed between values: Comma only!
   - **none**: No input sensor is connected
   - **quarter**, **half**, **full**: Rotary encoder, identified by fraction of a Gray-code cycle performed per detent/click
     - Select **half** if default value (**full**) requires 2 clicks per move
