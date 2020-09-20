@@ -2,8 +2,8 @@
 In some cases, the FlashFloppy firmware can give diagnostic
 information when you experience problems or performance issues. The
 FlashFloppy release archive includes an alternative firmware with
-diagnostic logging which is written to the file FFLOG.TXT on the USB
-drive.
+diagnostic logging which is written to the file FFLOG.TXT in the root
+folder or FF/ subfolder of your USB drive.
 
 ### Programming the Alternative Firmware
 
