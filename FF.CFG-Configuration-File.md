@@ -26,18 +26,20 @@ Default values are marked by asterisk.
 
 ### Drive Emulation:
 
-- **interface** = shugart | ibmpc | ibmpc-hdout | akai-s950 | amiga | jc*
-  - Pin assignments of the floppy-drive interface
+- **interface** = jc* | shugart | ibmpc | ...
+  - Pin assignments of the floppy-drive interface (pins 2 and 34)
+  - **jc**: Specified by jumper JC (open = **shugart**, closed = **ibmpc**)
   - **shugart**: Shugart interface (Amiga, Atari ST, many others)
   - **ibmpc**: IBM PC interface, no connection on pin 2
   - **ibmpc-hdout**: IBM PC, high-density-select output (Gotek->host) on pin 2
     - Do not select this option unless explicitly required for your system!
     - It is not required for IBM PC compatibles. Use **ibmpc** instead.
-  - **akai-s950**: Akai S950
+  - **jppc**: Japanese PC standard, RDY on pin 34, no connection on pin 2
+  - **jppc-hdout**: As *jppc* but with high-density select output on pin 2
+  - **akai-s950**: Legacy alias of *jppc-hdout*
   - **amiga**: Drive ID hack on pin 34. Use **shugart** instead when possible.
     - See [Amiga-specific hints](Host-Platforms#commodore-amiga) for advice
       on this setting.
-  - **jc**: Specified by jumper JC (closed = IBM PC, open = Shugart)
 
 - **host** = unspecified* | acorn | akai | ...
   - Host platform: Improves image-format detection for generic types

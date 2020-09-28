@@ -149,7 +149,7 @@ interface = akai-s950
 
 #### S2800, S3000:
 ```
-interface = akai-s950
+interface = ibmpc-hdout
 pin34 = dens
 ```
 
