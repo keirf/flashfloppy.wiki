@@ -168,17 +168,19 @@ Default values are marked by asterisk.
 - **nav-loop** = yes* | no
   - When navigating slots or a folder, loop at start/end of the list
 
-- **twobutton-action** = zero* | eject | rotary | rotary-fast | reverse
+- **twobutton-action** = zero* | eject | htu | rotary | rotary-fast | reverse
   - Actions of first two buttons
   - Multiple values can be specified, separated by commas (eg. *rotary,reverse*)
     - No whitespace allowed between values: Comma only!
   - **zero**: 1: Prev, 2: Next, Both: Slot 0
   - **eject**: 1: Prev, 2: Next, Both: Eject/Insert
+  - **htu**: 1. +10, 2: +1, Both: +100
+    - Navigation button behaviour closely matches the Gotek factory firmware
   - **rotary**: 1: Up-dir, 2: Select/Eject/Insert, Both: -
   - **rotary-fast**: 1: Prev (accelerated), 2: Next (accelerated), Both: Up-dir
   - **reverse**: Reverse operation of the buttons (useful if installed upside down)
 
-- **rotary** = none | quarter | half | full* | trackball | buttons | reverse
+- **rotary** = none | quarter | half | full* | trackball | buttons | reverse | v2
   - Type of input sensor at the rotary-encoder inputs (pins PC10 and PC11)
   - Multiple values can be specified, separated by commas (eg. *half,reverse*)
     - No whitespace allowed between values: Comma only!
@@ -189,6 +191,9 @@ Default values are marked by asterisk.
   - **trackball**: Blackberry-style trackball
   - **buttons**: Push-to-ground Prev/Next buttons
   - **reverse**: Reverse direction of the knob (useful if wired backwards!)
+  - **v2**: Use the rotary-encoder logic from FF v2.x.
+    - Use this if the newer logic is too strict and results in no, or missing, movements
+    - Can be used in concert with **quarter**, **half**, **full** (Default **full**)
 
 - **indexed-prefix** = quoted-string ("DSKA"*)
   - Prefix for image names in indexed navigation mode
