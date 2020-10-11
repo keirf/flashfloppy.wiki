@@ -21,6 +21,7 @@
 - [Spectrum](#spectrum)
 - [Tandy Color Computer](#tandy-color-computer)
 - [TI-99/4A](#ti-994a)
+- [TSC Flex](#tsc-flex)
 - [UKNC, DVK](#uknc-dvk)
 
 **Electronic synthesizers**:
@@ -615,6 +616,13 @@ Requires `host = tandy-coco` in FF.CFG to indentify DSK images as JVC format.
 ## TI-99/4A
 
 Requires `host = ti99` in FF.CFG to identify DSK images as V9T9 format.
+
+## TSC Flex
+
+Flex disks can have mixed density (single-density track 0,
+double-density everywhere else). Suitable formats are defined in
+**examples/Host/TSC_Flex/IMG.CFG** distributed with FlashFloppy. Copy
+this file to your USB stick.
 
 ## UKNC, DVK
 
