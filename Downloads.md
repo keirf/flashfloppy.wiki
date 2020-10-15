@@ -1,12 +1,12 @@
 ## Latest Releases
 
-- **v3.19 (Stable)**: [(Download)][v3.19-zip] [(Notes)][v3.19-notes]
+- **v3.20 (Stable)**: [(Download)][v3.20-zip] [(Notes)][v3.20-notes]
 - *Next Experimental release series TBA*
 <!--
 - **v3.14a (Experimental)**: [(Download)][v3.14a-zip] [(Notes)][v3.14a-notes]
 -->
 
-1. [**Download**][v3.19-zip] the ZIP file
+1. [**Download**][v3.20-zip] the ZIP file
 2. [**Program**](Firmware-Programming) a brand new
    [Gotek](Gotek-Compatibility); or
 3. [**Update**](Firmware-Update) an existing install
@@ -37,6 +37,7 @@ provide test feedback!
 ## Selected Old Releases
 
 ### Stable
+- **v3.19**: [(Download)][v3.19-zip] [(Notes)][v3.19-notes]
 - **v3.18**: [(Download)][v3.18-zip] [(Notes)][v3.18-notes]
 - **v3.17**: [(Download)][v3.17-zip] [(Notes)][v3.17-notes]
 - **v3.16**: [(Download)][v3.16-zip] [(Notes)][v3.16-notes]
@@ -92,6 +93,9 @@ provide test feedback!
 - **v0.7.4a**: [(Download)][v0.7.4a-zip]
 
 You can also browse through all available releases [here][all].
+
+[v3.20-zip]: https://github.com/keirf/FlashFloppy/releases/download/v3.20/flashfloppy-v3.20.zip
+[v3.20-notes]: https://github.com/keirf/FlashFloppy/releases/tag/v3.20
 
 [v3.19-zip]: https://github.com/keirf/FlashFloppy/releases/download/v3.19/flashfloppy-v3.19.zip
 [v3.19-notes]: https://github.com/keirf/FlashFloppy/releases/tag/v3.19
