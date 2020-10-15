@@ -87,6 +87,10 @@ The track-scope parameters are:
   - Successive sectors are numbered sequentially upwards
   - Numbers may be expressed in hexadecimal with 0x prefix (eg. 0xab).
 
+- **h** = 0|1|auto (auto*)
+  - Head number for all sectors on the track
+  - **auto**: Use the physical drive head number
+
 - **mode** = fm | mfm*
   - Recording mode
 
