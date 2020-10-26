@@ -30,8 +30,7 @@ troubleshooting for specific host systems.
 
 FlashFloppy requires a USB drive formatted with FAT32 (note that ExFAT
 and NTFS are *not* supported). Most USB sticks are factory-formatted
-appropriately. If erasing the entire drive on a Mac, be sure to select
-the legacy "Master Boot Record" partitioning scheme.
+appropriately.
 
 ## Configuration Files
 
