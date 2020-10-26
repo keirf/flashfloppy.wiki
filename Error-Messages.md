@@ -5,7 +5,7 @@ LED, LCD, or OLED screen.
 
 This is not explicitly an error code or condition, but the default display
 if a valid USB stick is not inserted. Make sure your USB stick is properly
-inserted, legacy partitioned (MBR rather than GPT) and FAT32 formatted.
+inserted and FAT32 formatted.
 
 ### `Fnn` / `*FAT*nn*` / `*FATFS* nn`
 

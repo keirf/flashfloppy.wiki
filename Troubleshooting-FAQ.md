@@ -10,8 +10,7 @@
   - This is the default display if a valid USB stick is not inserted.
   If you have inserted a stick then either FlashFloppy does not
   recognise it (try another stick) or the stick is not suitably
-  formatted -- be sure that the stick is legacy partitioned (MBR
-  rather than GPT), and FAT32 formatted.
+  formatted -- be sure that the stick is FAT32 formatted.
 
 - **My Gotek will only display 'FlashFloppy' and version number**
   - This is equivalent to the above problem, but with an LCD/OLED display.
@@ -38,7 +37,7 @@ Gotek. It usually survives, but USB sticks are instantly killed.
 - **I've tried everything! FlashFloppy isn't working right!**
   - You may want to [raise an issue][issue-tracker] to receive further help.
 Things to try first:
-       1. Ensure you are running an up-to-date version of FlashFloppy.
+       1. Ensure you are running the latest version of FlashFloppy.
        2. Carefully check your FF.CFG file.
        3. Reset the Gotek to [Factory Defaults](FF.CFG-Configuration-File#resetting-to-factory-default-configuration).
        4. Try a different USB drive.
