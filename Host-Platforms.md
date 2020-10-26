@@ -154,7 +154,7 @@ interface = ibmpc-hdout
 pin34 = dens
 ```
 
-#### S01:
+#### S01, S900:
 ```
 interface = shugart
 ```
