@@ -201,16 +201,16 @@ Default values are marked by asterisk.
  
 ### Display:
 
-- **display-type** = auto* | lcd-CCxRR | oled[-128xNN][-rotate][-narrow[er]][-ztech]
+- **display-type** = auto* | lcd-CCxRR | oled-128xNN[-rotate][-narrow[er]]...
   - **auto**: Auto-detect (7-seg LED, LCD, OLED)
   - **lcd-CCxRR**: CCxRR backlit LCD with I2C backpack (CC=16-40, RR=02-04)
-    - **[v2.x]** Only two-row (RR=02) displays are supported
   - **oled-128xNN**: 128xNN I2C OLED (NN = 32 | 64)
     - **-rotate**: OLED view is rotated 180 degrees
     - **-narrow[er]**: OLED view is restricted to Gotek display cutout
       - **-narrow**: 18 characters of 6x13 font
       - **-narrower**: 16 characters of 6x13 font
-  - **-ztech**: ZHONGJY_TECH 2.23" 128x32 SSD1305 OLED display
+    - **-inverse**: Inverse/reverse video (white text on black)
+    - **-ztech**: ZHONGJY_TECH 2.23" 128x32 SSD1305 OLED display
       - Must be explicitly configured as cannot be automatically detected
 
 - **oled-font** = 6x13* | 8x16
