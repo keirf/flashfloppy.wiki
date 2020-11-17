@@ -209,7 +209,7 @@ Default values are marked by asterisk.
     - **-narrow[er]**: OLED view is restricted to Gotek display cutout
       - **-narrow**: 18 characters of 6x13 font
       - **-narrower**: 16 characters of 6x13 font
-    - **-inverse**: Inverse/reverse video (white text on black)
+    - **-inverse**: Inverse/reverse video (black text on white background)
     - **-ztech**: ZHONGJY_TECH 2.23" 128x32 SSD1305 OLED display
       - Must be explicitly configured as cannot be automatically detected
 
