@@ -501,6 +501,16 @@ directly as follows:
 Roland synths typically work out of the box with no special configuration
 required in FF.CFG, and a jumper at position S0 only at the rear of the Gotek.
 
+### Slow loading
+
+OS and System disks will load very slowly using default FlashFloppy
+settings on some synths. This can be fixed using
+**examples/Host/Roland/IMG.CFG** copied to your USB drive, and rename
+your OS image file to have suffix **.os.img**. Read the comments in
+the IMG.CFG file for more information.
+
+### Variations
+
 **E-96**: Requires `pin02 = dens` in FF.CFG.
 
 **G-1000 Arranger**: Jumper at position **S1** only.
@@ -554,16 +564,9 @@ Card use a different algorithm and work correctly.  It is unknown if
 the FORMAT command in SMSQ/e running on a Super Gold Card works or
 not.
 
-You cannot format ED disk images but with the following entry in
-IMG.CFG you can read and write to pre-formatted IMG images with the
-file suffix **.qled.img**:
-```
-[qled]
-cyls = 80
-heads = 2
-secs = 10
-bps = 2048
-```
+You cannot format ED disk images but, using
+**examples/Host/Sinclair_QL/IMG.CFG** copied to your USB drive,
+you can read and write to pre-formatted IMG images.
 
 Images can be generated using the
 [Qltools utility](https://github.com/NormanDunbar/qltools/releases)
