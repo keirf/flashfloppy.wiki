@@ -8,26 +8,13 @@ This project is cross-compiled on an x86 Ubuntu Linux system. However
 other similar Linux-base systems (or a Linux virtual environment on
 another OS) can likely be made to work quite easily.
 
-The Ubuntu package prerequisites include:
-- git
-- gcc-arm-none-eabi
-- python-pip
-- srecord
-- stm32flash
-- zip, unzip
-- wget
+The following instructions apply specifically to **Ubuntu 20.04**. You can
+see them applied in practice in FlashFloppy's [CI workflow file][ci].
 
-If the stm32flash package is unavailable on your system then it must
-be downloaded from Sourceforge and built locally.
-
-The Python library prerequisites include:
-- crcmod
-- intelhex
-
-To install the prerequisites on Ubuntu:
+To install the prerequisites:
 ```
- # sudo apt install git gcc-arm-none-eabi python-pip srecord stm32flash zip unzip wget
- # pip install --user crcmod intelhex
+ # sudo apt -y install git gcc-arm-none-eabi python3-pip srecord stm32flash zip unzip wget
+ # python3 -m pip install --user crcmod intelhex
 ```
 
 To build the FlashFloppy firmware:
@@ -59,3 +46,5 @@ FlashFloppy distribution zip file from the following command line:
 ```
  # docker run -v $(pwd):/output --rm -ti planeturban/docker-flashfloppy
 ```
+
+[ci]: https://github.com/keirf/FlashFloppy/blob/master/.github/workflows/ci.yml
