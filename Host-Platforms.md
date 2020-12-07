@@ -202,11 +202,12 @@ ignored.
 
 ## Amstrad PCW
 
-PCW uses a 26-pin header with integrated power as described [here
-(CPCWiki)][shugart-26], requiring an adapter to connect to the Gotek
-34-pin header plus power. Please note that this is **NOT** the same as
-the CPC 26-pin header, and if you use a CPC-compatible adapter or
-cable you may damage your Gotek or your PCW!
+**WARNING:** Some PCW models (PCW9512+, PCW9526, PCW10) use a
+26-pin header with integrated power
+as described [here (CPCWiki)][shugart-26], requiring an adapter to
+connect to the Gotek 34-pin header plus power. Please note that this
+is **NOT** the same as the CPC 26-pin header, and if you use a
+CPC-compatible adapter or cable you may damage your Gotek or your PCW!
 
 #### Fixing Boot-Time Hangs
 
