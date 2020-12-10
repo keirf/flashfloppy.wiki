@@ -52,7 +52,6 @@ Default values are marked by asterisk.
   - **fluke**: Fluke (9100)
   - **gem**: General Music (S2, S3, S2R)
   - **ibm-3174**: IBM 3174 Establishment Controller
-  - **kaypro**: Kaypro
   - **memotech**: Memotech
   - **msx**: MSX
   - **nascom**: Nascom (1, 2)

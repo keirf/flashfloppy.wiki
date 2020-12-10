@@ -13,6 +13,7 @@
 - [IBM 3174](#ibm-3174)
 - [IBM PC](#ibm-pc)
 - [IBM PS/2](#ibm-ps2)
+- [Kaypro](#kaypro)
 - [Memotech](#memotech)
 - [MSX](#msx)
 - [NEC PC-98](#nec-pc-98)
@@ -439,6 +440,13 @@ disconnected** in your interface cable!
 
 Also note: You may need to ground pin 4 (place a jumper at J5) for the
 Gotek to be detected as a High Density drive.
+
+## Kaypro
+
+Kaypro disk images are typically TD0 or IMD format. These can be converted
+to HFE, or to IMG (raw sector image). In the latter case you will require
+the format definitions defined in **examples/Host/Kaypro/IMG.CFG**,
+distributed with FlashFloppy. Copy this file to your USB stick.
 
 ## Korg
 
