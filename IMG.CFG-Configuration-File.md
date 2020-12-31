@@ -44,7 +44,7 @@ For optional parameters, the default values are marked by asterisk.
 Image-scope parameters apply to whole disk images. They cannot appear in a
 **tracks** sub-section (as described below).
 
-- **cyls** = 1-254 (**Mandatory**)
+- **cyls** = 1-255 (**Mandatory**)
   - Number of cylinders
 
 - **heads** = 1-2 (**Mandatory**)
