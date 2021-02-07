@@ -655,6 +655,13 @@ It also requires the following line in FF.CFG:
 chgrst = pa14
 ```
 
+#### PSR-1700
+
+[Reported working][psr1700] with a custom adapter cable to interface
+to the Yamaha's 24-way FFC connector. Please note you will need soldering
+experience and the risk of damage is high if you don't know what you're
+doing! To my knowledge no pre-made adapter kit exists.
+
 #### QX5FD
 
 Reported working as a Shugart drive (jumper at S0 only) using HFE image files.
@@ -673,3 +680,4 @@ at MO and JC.
 [shugart-26]: http://www.cpcwiki.eu/forum/amstrad-cpc-hardware/gotek-(flashfloppy)-wiring-for-a-pcw9512
 [pcw-hack]: https://fabriziodivittorio.blogspot.com/2018/05/installazione-gotek-su-amstrad-pcw-9512.html
 [pcw-hw]: https://www.seasip.info/Unix/Joyce/hardware.pdf
+[psr1700]: https://github.com/keirf/FlashFloppy/issues/421
