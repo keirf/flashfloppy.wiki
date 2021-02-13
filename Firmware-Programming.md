@@ -70,6 +70,24 @@ This method requires a USB-A to USB-A cable, a pair of jumper wires to
 configure the programming header of the Gotek, and the ***.dfu**
 programming file contained in the FlashFloppy distribution.
 
+### USB Programming Setup
+
+To configure the programming header of the Gotek, temporarily place
+jumper wires across the following programming pins:
+
+- Boot and 3V
+
+- Tx and 5V
+
+  ![usb-programming](assets/usb-programming.png)
+
+  Because these jumper wires are temporary and only used for this
+  initial programming, you can simply use short lengths of hookup
+  wire. In doing so, ensure the exposed ends of your wires are not
+  touching each other.
+
+  ![usb-programming-headers](assets/usb-programming-headers.jpg)
+
 ### Windows
 
 For more details watch the following Youtube video. **Note:** The
@@ -81,17 +99,18 @@ skipped.
 
 ### Linux / Mac
 
-Firstly, set the programming jumpers as described in the Windows tutorial
-video, above. Ignore the rest of the video, which is Windows-specific.
+Firstly, set the programming jumpers as described above, and detailed in the Windows tutorial
+video. Ignore the rest of the video, which is Windows-specific.
 
 Connect the Gotek to your host using a USB-A to USB-A cable. 
 
 Programming requires the `dfu-util` command-line tool which can be
 downloaded via your package manager (Linux), or Homebrew (on
-MacOS). Programming is then as simple as (for v0.10 in this example):
+macOS). Programming is then as simple as (for v3.23 in this example):
+
 ```
-sudo dfu-util -a 0 -s :unprotect:force -D FF_Gotek-v0.10.dfu
-sudo dfu-util -a 0 -D FF_Gotek-v0.10.dfu
+sudo dfu-util -a 0 -s :unprotect:force -D FF_Gotek-v3.23.dfu
+sudo dfu-util -a 0 -D FF_Gotek-v3.23.dfu
 ```
 
 The first line is only needed if the Gotek Flash is read-protected (this
@@ -100,7 +119,7 @@ the Gotek, you may need to wait some seconds before issuing the second
 command, while the DFU device is re-enumerated.
 
 There are reports of some issues connecting as a DFU device to
-MacOS. In some cases this can be solved by connecting via an external
+macOS. In some cases this can be solved by connecting via an external
 USB hub.
 
 [an2606]: http://www.st.com/resource/en/application_note/cd00167594.pdf
