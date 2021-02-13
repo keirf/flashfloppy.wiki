@@ -73,20 +73,16 @@ programming file contained in the FlashFloppy distribution.
 ### USB Programming Setup
 
 To configure the programming header of the Gotek, temporarily place
-jumper wires across the following programming pins:
+jumper wires across the following pin pairs: **Boot**-**3V** and
+**Tx**-**5V**.
 
-- Boot and 3V
+Because these jumper wires are temporary and only used for this
+initial programming, you can simply use short lengths of hookup
+wire. In doing so, ensure the exposed ends of your wires are not
+touching each other.
 
-- Tx and 5V
-
-  ![usb-programming](assets/usb-programming.png)
-
-  Because these jumper wires are temporary and only used for this
-  initial programming, you can simply use short lengths of hookup
-  wire. In doing so, ensure the exposed ends of your wires are not
-  touching each other.
-
-  ![usb-programming-headers](assets/usb-programming-headers.jpg)
+<img width="50%" src="https://raw.githubusercontent.com/wiki/keirf/FlashFloppy//assets/usb-programming.png">
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/FlashFloppy//assets/usb-programming-headers.jpg">
 
 ### Windows
 
