@@ -373,7 +373,7 @@ software. Notes:
 * IMG format is not supported for Mirage or SQ-80 (ie. 880kB) formats
 * IMG format is especially preferred for 1600kB HD disks
 
-**ASR, TS:** Some Ensoniq series (notably ASR and TS)
+**ASR, MR61, TS:** These series
 require an IBM-PC interface with density-select output. These require
 a jumper on S0 **only**, and the following additional line in FF.CFG:
 ```
