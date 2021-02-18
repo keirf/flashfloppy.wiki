@@ -94,11 +94,21 @@ the hack or replace it with a germanium diode (cathode to pin 30).
   - First please make sure you are running latest firmware and
 AUTOBOOT (both are included in the [latest release](Downloads)).
 If the problem persists then the drive's READY signal is probably
-not reaching the Amiga. You can test this by booting [SysTest][systest],
+not reaching the Amiga. You can test this by booting [Amiga Test Kit][atk],
 running the floppy read test, and check for the "no READY signal" warning.
 In this case either your ribbon cable is worn out, or you have an Escom
 board in need of further modding (check out the additional jumper wire
 in [this Youtube video][a1200_mod]).
+
+- **The AUTOBOOT file selector fails with `ERROR: writesector -> failure
+while seeking the track 00!`**
+  - If your Gotek is internal, check that you are using a straight ribbon
+    cable and the Gotek is jumpered S0. If you only have a twisted
+    cable (pins 10-16 are swapped round on the ribbon) then you
+    must jumper MO instead of S0. However a standard setup of S0
+    plus straight cable is recommended for your future sanity!
+  - Run [Amiga Test Kit][atk] and run the floppy read/write tests on
+    your Gotek drive.
 
 - **I cannot save my game and/or highscore in certain games**
   - This is an occasional problem with certain cracked games available as
@@ -112,7 +122,6 @@ it saves to the game disk itself then you will need to copy the game disk
 from ADF to HFE using [X-Copy][xcopy].
 
 [a1200_mod]: https://www.youtube.com/watch?v=G6fYOjTYvXM
-[systest]: https://github.com/keirf/Amiga-Stuff/blob/master/README.md
 
 ## Raw Images (IMG/IMA)
 
@@ -172,3 +181,4 @@ writes. Generally they are intended for archiving rather than emulation.
 [issue-tracker]: https://github.com/keirf/FlashFloppy/issues
 [facebook]: https://www.facebook.com/groups/flashfloppy/
 [xcopy]: http://jope.fi/xcopy/
+[atk]: https://github.com/keirf/Amiga-Stuff/blob/master/README.md
