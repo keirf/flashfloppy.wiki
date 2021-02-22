@@ -32,7 +32,7 @@ serial interface used for
 Follow the above instructions but replace the final `make` line as
 follows:
 ```
- # debug=y make dist
+ # make dist debug=y
 ```
 
 The default baud rate is 3Mbps. If this is too fast for your
