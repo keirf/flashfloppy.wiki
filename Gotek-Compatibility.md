@@ -8,8 +8,6 @@ being replaced, this particular distinction between Gotek models is
 irrelevant: all of them can handle an almost infinite range of disk
 formats with FlashFloppy installed.
 
-![34-pin Gotek](assets/gotek-34pin.jpg)
-
 Unless performing display and rotary encoder
 [upgrades](Hardware-Mods), choose a model with three-digit LED
 display. Be aware that the very cheapest models often have no display
@@ -17,7 +15,27 @@ and buttons, which makes disk changes impossible unless you install
 your own alternatives. There also exist some older models with a
 two-digit LED display: although compatible, try to avoid these.
 
-![3-button Gotek](assets/gotek-three-button.jpg)
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/FlashFloppy//assets/gotek-34pin.jpg">
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/FlashFloppy//assets/gotek-three-button.jpg">
+
+## Update April 2021: Artery Microcontrollers
+
+Starting Spring 2021, the STM32F105 microcontroller previously used has
+been replaced with Artery AT32F415 varieties due to cost and availability.
+These come on two PCB types:
+- **SFRC922D:** Carries the 64-pin AT32F415RCT7. This PCB is shared with
+STM32F105RBT6; You cannot tell which MCU is installed without opening
+the Gotek.
+- **SFRC922AT3:** Carries the smaller 48-pin AT32F415CBT7.
+This PCB is missing the usual header pins for installing a rotary
+encoder; Instead the CLK/DT wires can be connected to pins PA13 (SWDIO)
+and PA14 (SWCLK) on the [programming port][pport].
+
+Although largely compatible with STM32F105, these chips have only *half*
+the RAM (32kB). This makes it difficult to reliably support some operations,
+particularly track formatting and HFE image types. Reliability of these
+operations will depend on USB stick performance, and is also expected
+to improve with future firmware updates.
 
 ## Models to Avoid
 
@@ -38,3 +56,4 @@ model via JTAG, and header assignments.
 
 [issue-155]: https://www.github.com/keirf/FlashFloppy/issues/155
 [issue-232]: https://www.github.com/keirf/FlashFloppy/issues/232
+[pport]: https://raw.githubusercontent.com/wiki/keirf/FlashFloppy//assets/pheader.jpg

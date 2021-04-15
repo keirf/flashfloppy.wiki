@@ -31,6 +31,7 @@ For further information please see the [**Donations page**](Donations).
 
 ### Installation
 - [Gotek Compatibility](Gotek-Compatibility)
+  - [Spring 2021: Artery MCUs](Gotek-Compatibility#update-april-2021-artery-microcontrollers)
 - [Firmware Programming](Firmware-Programming)
 - [Firmware Update](Firmware-Update)
 - [Hardware Mods](Hardware-Mods)

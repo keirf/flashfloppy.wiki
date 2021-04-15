@@ -152,6 +152,9 @@ Rotating the dial should now have the same effect as pushing the
 buttons: anti-clockwise for down, and clockwise for up.
 
 Troubleshooting:
+- **SFRC922AT3**: This PCB is missing the CLK/DT header. Instead
+the CLK/DT wires can be connected to pins PA13 (SWDIO)
+and PA14 (SWCLK) on the [programming port][pport].
 - Directional controls are inverted: swap the A and B (aka CLK, DT) wires.
 - Four clicks are required to move a single step: specify
   `rotary=gray` in [FF.CFG][ffcfg]
@@ -317,3 +320,4 @@ extra circuitry (eg. pull-up resistor and an open-drain MOSFET to
 invert the switch signal).
 
 [ffcfg]: FF.CFG-Configuration-File
+[pport]: https://raw.githubusercontent.com/wiki/keirf/FlashFloppy//assets/pheader.jpg
