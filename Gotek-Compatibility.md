@@ -22,7 +22,7 @@ two-digit LED display: although compatible, try to avoid these.
 
 Starting Spring 2021, the STM32F105 microcontroller previously used has
 been replaced with Artery AT32F415 varieties due to cost and availability.
-These come on two PCB types:
+These are supplied on two PCB types:
 - **SFRC922D:** Carries the 64-pin AT32F415RCT7. This PCB is shared with
 STM32F105RBT6; You cannot tell which MCU is installed without opening
 the Gotek.
@@ -30,6 +30,9 @@ the Gotek.
 This PCB is missing the usual header pins for installing a rotary
 encoder; Instead the CLK/DT wires can be connected to pins PA13 (SWDIO)
 and PA14 (SWCLK) on the [programming port][pport].
+
+Artery Goteks can be programmed via USB-DFU using Artery-specific
+software. A full guide can be found on [msx.org][artery-dfu].
 
 Although largely compatible with STM32F105, these chips have only *half*
 the RAM (32kB). This makes it difficult to reliably support some operations,
@@ -57,3 +60,4 @@ model via JTAG, and header assignments.
 [issue-155]: https://www.github.com/keirf/FlashFloppy/issues/155
 [issue-232]: https://www.github.com/keirf/FlashFloppy/issues/232
 [pport]: https://raw.githubusercontent.com/wiki/keirf/FlashFloppy//assets/pheader.jpg
+[artery-dfu]: https://www.msx.org/forum/msx-talk/hardware/goteks-with-new-guts
