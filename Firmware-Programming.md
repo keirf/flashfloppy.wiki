@@ -70,6 +70,12 @@ This method requires a USB-A to USB-A cable, a pair of jumper wires to
 configure the programming header of the Gotek, and the ***.dfu**
 programming file contained in the FlashFloppy distribution.
 
+### Update April 2021: New Artery Goteks
+
+The latest Goteks are using [Artery MCUs](Gotek-Compatibility#update-april-2021-artery-microcontrollers)
+which require Artery-specific DFU programming software. A full guide
+can be found on [msx.org][artery-dfu].
+
 ### USB Programming Setup
 
 To configure the programming header of the Gotek, temporarily place
@@ -119,3 +125,4 @@ macOS. In some cases this can be solved by connecting via an external
 USB hub.
 
 [an2606]: http://www.st.com/resource/en/application_note/cd00167594.pdf
+[artery-dfu]: https://www.msx.org/forum/msx-talk/hardware/goteks-with-new-guts
