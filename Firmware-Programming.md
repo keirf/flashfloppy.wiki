@@ -1,8 +1,73 @@
 The first installation of this firmware onto Gotek can be done either
-by [serial](#method-1-serial-programming) or
-[USB](#method-2-usb-programming) link to a host PC.
+by [USB](#method-1-usb-programming) or [serial](#method-2-serial-programming)
+link to a host PC.
 
-## Method 1: Serial Programming
+## Method 1: USB Programming
+
+This method requires a USB-A to USB-A cable, a pair of jumper wires to
+configure the programming header of the Gotek, and the ***.dfu**
+programming file contained in the FlashFloppy distribution.
+
+### Update April 2021: New Artery Goteks
+
+The latest Goteks are using [Artery MCUs](Gotek-Compatibility#update-april-2021-artery-microcontrollers)
+which require Artery-specific DFU programming software. A full guide
+can be found on [msx.org][artery-dfu], or a video guide on
+[YouTube](http://www.youtube.com/watch?v=mvjgHGA9Gc8 "Artery USB DFU Programming").
+
+
+### USB Programming Setup
+
+To configure the programming header of the Gotek, temporarily place
+jumper wires across the following pin pairs: **Boot**-**3V** and
+**Tx**-**5V**.
+
+Because these jumper wires are temporary and only used for this
+initial programming, you can simply use short lengths of hookup
+wire. In doing so, ensure the exposed ends of your wires are not
+touching each other.
+
+<img width="50%" src="https://raw.githubusercontent.com/wiki/keirf/FlashFloppy//assets/usb-programming.png">
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/FlashFloppy//assets/usb-programming-headers.jpg">
+
+### Windows
+
+For more details watch the following Youtube video. **Note:** The
+***.dfu** file is now included in the FlashFloppy distribution; there
+is no need to create it from the ***.hex** file and those steps can be
+skipped.
+
+[![Flash Gotek without Serial Adapter](http://img.youtube.com/vi/yUOyZB9cro4/0.jpg)](http://www.youtube.com/watch?v=yUOyZB9cro4 "Flash Gotek without Serial Adapter")
+
+### Linux / Mac
+
+Firstly, set the programming jumpers as described above, and detailed in the Windows tutorial
+video. Ignore the rest of the video, which is Windows-specific.
+
+Connect the Gotek to your host using a USB-A to USB-A cable. 
+
+Programming requires the `dfu-util` command-line tool which can be
+downloaded via your package manager (Linux), or Homebrew (on
+macOS). Programming is then as simple as (for v3.23 in this example):
+
+```
+sudo dfu-util -a 0 -s :unprotect:force -D FF_Gotek-v3.23.dfu
+sudo dfu-util -a 0 -D FF_Gotek-v3.23.dfu
+```
+
+The first line is only needed if the Gotek Flash is read-protected (this
+is the case for factory-fresh Goteks). Since the `unprotect` command resets
+the Gotek, you may need to wait some seconds before issuing the second
+command, while the DFU device is re-enumerated.
+
+There are reports of some issues connecting as a DFU device to
+macOS. In some cases this can be solved by connecting via an external
+USB hub.
+
+[an2606]: http://www.st.com/resource/en/application_note/cd00167594.pdf
+[artery-dfu]: https://www.msx.org/forum/msx-talk/hardware/goteks-with-new-guts
+
+## Method 2: Serial Programming
 
 A nice video summary of this method using programming software on
 Windows is available on Youtube courtesy of Kris Cochrane. It also
@@ -63,66 +128,3 @@ then use stm32flash to do the programming (for v0.10 in this example):
   (R) is 10K; these can safely be connected to VCC/+V of 3.3V or 5V.
 
 ![Programming pullups](assets/programming_pullups.jpg)
-
-## Method 2: USB Programming
-
-This method requires a USB-A to USB-A cable, a pair of jumper wires to
-configure the programming header of the Gotek, and the ***.dfu**
-programming file contained in the FlashFloppy distribution.
-
-### Update April 2021: New Artery Goteks
-
-The latest Goteks are using [Artery MCUs](Gotek-Compatibility#update-april-2021-artery-microcontrollers)
-which require Artery-specific DFU programming software. A full guide
-can be found on [msx.org][artery-dfu].
-
-### USB Programming Setup
-
-To configure the programming header of the Gotek, temporarily place
-jumper wires across the following pin pairs: **Boot**-**3V** and
-**Tx**-**5V**.
-
-Because these jumper wires are temporary and only used for this
-initial programming, you can simply use short lengths of hookup
-wire. In doing so, ensure the exposed ends of your wires are not
-touching each other.
-
-<img width="50%" src="https://raw.githubusercontent.com/wiki/keirf/FlashFloppy//assets/usb-programming.png">
-<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/FlashFloppy//assets/usb-programming-headers.jpg">
-
-### Windows
-
-For more details watch the following Youtube video. **Note:** The
-***.dfu** file is now included in the FlashFloppy distribution; there
-is no need to create it from the ***.hex** file and those steps can be
-skipped.
-
-[![Flash Gotek without Serial Adapter](http://img.youtube.com/vi/yUOyZB9cro4/0.jpg)](http://www.youtube.com/watch?v=yUOyZB9cro4 "Flash Gotek without Serial Adapter")
-
-### Linux / Mac
-
-Firstly, set the programming jumpers as described above, and detailed in the Windows tutorial
-video. Ignore the rest of the video, which is Windows-specific.
-
-Connect the Gotek to your host using a USB-A to USB-A cable. 
-
-Programming requires the `dfu-util` command-line tool which can be
-downloaded via your package manager (Linux), or Homebrew (on
-macOS). Programming is then as simple as (for v3.23 in this example):
-
-```
-sudo dfu-util -a 0 -s :unprotect:force -D FF_Gotek-v3.23.dfu
-sudo dfu-util -a 0 -D FF_Gotek-v3.23.dfu
-```
-
-The first line is only needed if the Gotek Flash is read-protected (this
-is the case for factory-fresh Goteks). Since the `unprotect` command resets
-the Gotek, you may need to wait some seconds before issuing the second
-command, while the DFU device is re-enumerated.
-
-There are reports of some issues connecting as a DFU device to
-macOS. In some cases this can be solved by connecting via an external
-USB hub.
-
-[an2606]: http://www.st.com/resource/en/application_note/cd00167594.pdf
-[artery-dfu]: https://www.msx.org/forum/msx-talk/hardware/goteks-with-new-guts
