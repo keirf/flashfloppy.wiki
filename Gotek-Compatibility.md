@@ -36,7 +36,7 @@ software. A full guide can be found on [msx.org][artery-dfu].
 
 Although largely compatible with STM32F105, these chips have only *half*
 the RAM (32kB). This makes it difficult to reliably support some operations,
-particularly track formatting and HFE image types. Reliability of these
+particularly track formatting of high-density HFE images. Reliability of these
 operations will depend on USB stick performance, and is also expected
 to improve with future firmware updates.
 
