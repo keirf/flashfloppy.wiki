@@ -1,10 +1,7 @@
 ## Latest Releases
 
 - **v3.28 (Stable)**: [(Download)][v3.28-zip] [(Notes)][v3.28-notes]
-- *Next Experimental release series TBA*
-<!--
-- **v3.14a (Experimental)**: [(Download)][v3.14a-zip] [(Notes)][v3.14a-notes]
--->
+- **v4.0a (Experimental)**: [(Download)][v4.0a-zip] [(Notes)][v4.0a-notes]
 
 1. [**Download**][v3.28-zip] the ZIP file
 2. [**Program**](Firmware-Programming) a brand new
@@ -22,17 +19,15 @@ and community management.
 If you would like to **support FlashFloppy's development**, please see
 the [**Donations page**](Donations).
 
-<!--
 ## Stable vs Experimental
 
-- v2.x release series is well tested and has sufficient features for the
+- v3.x release series is well tested and has sufficient features for the
 majority of users.
-- v3.x is the development series containing major new
-features and design changes.
+- v4.x is the development series containing major new
+features and design changes, including all-new asynchronous I/O handling.
 
-Use v3.x if you need or love the latest features, or you would like to
+Use v4.x if you need or love the latest features, or you would like to
 provide test feedback!
--->
 
 ## Selected Old Releases
 
@@ -98,6 +93,9 @@ provide test feedback!
 - **v0.7.4a**: [(Download)][v0.7.4a-zip]
 
 You can also browse through all available releases [here][all].
+
+[v4.0a-zip]: https://github.com/keirf/FlashFloppy/releases/download/v4.0a/flashfloppy-v4.0a.zip
+[v4.0a-notes]: https://github.com/keirf/FlashFloppy/releases/tag/v4.0a
 
 [v3.28-zip]: https://github.com/keirf/FlashFloppy/releases/download/v3.28/flashfloppy-v3.28.zip
 [v3.28-notes]: https://github.com/keirf/FlashFloppy/releases/tag/v3.28

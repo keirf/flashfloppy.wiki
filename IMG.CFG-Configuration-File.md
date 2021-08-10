@@ -106,6 +106,10 @@ The track-scope parameters are:
 - **rpm** = 1-1000 (300*)
   - Rotational RPM
 
+- **gap2** = 0-255|auto (auto*)
+  - Sector post-ID gap, in bytes.
+  - **auto**: Auto-select based on recording mode and sector size
+
 - **gap3** = 0-255|auto (auto*)
   - Sector post-data gap, in bytes.
   - **auto**: Auto-select based on recording mode and sector size
