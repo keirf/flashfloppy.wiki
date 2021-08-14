@@ -2,6 +2,7 @@
 
 - **v3.28 (Stable)**: [(Download)][v3.28-zip] [(Notes)][v3.28-notes]
 - **v4.0a (Experimental)**: [(Download)][v4.0a-zip] [(Notes)][v4.0a-notes]
+(**WARNING:** Alpha release, for testing only!)
 
 1. [**Download**][v3.28-zip] the ZIP file
 2. [**Program**](Firmware-Programming) a brand new
