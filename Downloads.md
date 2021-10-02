@@ -1,10 +1,10 @@
 ## Latest Releases
 
-- **v3.28 (Stable)**: [(Download)][v3.28-zip] [(Notes)][v3.28-notes]
-- **v4.0a (Experimental)**: [(Download)][v4.0a-zip] [(Notes)][v4.0a-notes]
+- **v3.29 (Stable)**: [(Download)][v3.29-zip] [(Notes)][v3.29-notes]
+- **v4.1a (Experimental)**: [(Download)][v4.1a-zip] [(Notes)][v4.1a-notes]
 (**WARNING:** Alpha release, for testing only!)
 
-1. [**Download**][v3.28-zip] the ZIP file
+1. [**Download**][v3.29-zip] the ZIP file
 2. [**Program**](Firmware-Programming) a brand new
    [Gotek](Gotek-Compatibility); or
 3. [**Update**](Firmware-Update) an existing install
@@ -32,7 +32,11 @@ provide test feedback!
 
 ## Selected Old Releases
 
+### v4 Development
+- **v4.0a**: [(Download)][v4.0a-zip] [(Notes)][v4.0a-notes]
+
 ### Stable
+- **v3.28**: [(Download)][v3.28-zip] [(Notes)][v3.28-notes]
 - **v3.25**: [(Download)][v3.25-zip] [(Notes)][v3.25-notes]
 - **v3.23**: [(Download)][v3.23-zip] [(Notes)][v3.23-notes]
 - **v3.22**: [(Download)][v3.22-zip] [(Notes)][v3.22-notes]
@@ -95,8 +99,14 @@ provide test feedback!
 
 You can also browse through all available releases [here][all].
 
+[v4.1a-zip]: https://github.com/keirf/FlashFloppy/releases/download/v4.1a/flashfloppy-v4.1a.zip
+[v4.1a-notes]: https://github.com/keirf/FlashFloppy/releases/tag/v4.1a
+
 [v4.0a-zip]: https://github.com/keirf/FlashFloppy/releases/download/v4.0a/flashfloppy-v4.0a.zip
 [v4.0a-notes]: https://github.com/keirf/FlashFloppy/releases/tag/v4.0a
+
+[v3.29-zip]: https://github.com/keirf/FlashFloppy/releases/download/v3.29/flashfloppy-v3.29.zip
+[v3.29-notes]: https://github.com/keirf/FlashFloppy/releases/tag/v3.29
 
 [v3.28-zip]: https://github.com/keirf/FlashFloppy/releases/download/v3.28/flashfloppy-v3.28.zip
 [v3.28-notes]: https://github.com/keirf/FlashFloppy/releases/tag/v3.28
