@@ -6,7 +6,7 @@
 
 ## Installation
 - [Gotek Compatibility](Gotek-Compatibility)
-  - [Spring 2021: Artery MCUs](Gotek-Compatibility#update-april-2021-artery-microcontrollers)
+  - [Artery MCUs](Gotek-Compatibility#artery-mcus)
 - [Firmware Programming](Firmware-Programming)
 - [Firmware Update](Firmware-Update)
 - [Hardware Mods](Hardware-Mods)

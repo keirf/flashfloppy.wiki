@@ -18,18 +18,25 @@ two-digit LED display: although compatible, try to avoid these.
 <img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/FlashFloppy//assets/gotek-34pin.jpg">
 <img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/FlashFloppy//assets/gotek-three-button.jpg">
 
-## Update April 2021: Artery Microcontrollers
+## Artery MCUs
 
 Starting Spring 2021, the STM32F105 microcontroller previously used has
 been replaced with Artery AT32F415 varieties due to cost and availability.
-These are supplied on two PCB types:
-- **SFRC922D:** Carries the 64-pin AT32F415RCT7. This PCB is shared with
-STM32F105RBT6; You cannot tell which MCU is installed without opening
+These are supplied on a number of PCB types with different MCU packages:
+- **SFRC922D (LQFP64):** This PCB is shared with
+STM32F105; You cannot tell which MCU is installed without opening
 the Gotek.
-- **SFRC922AT3:** Carries the smaller 48-pin AT32F415CBT7.
+- **SFRC922AT3 (LQFP48):**
 This PCB is missing the usual header pins for installing a rotary
 encoder; Instead the CLK/DT wires can be connected to pins PA13 (SWDIO)
 and PA14 (SWCLK) on the [programming port][pport].
+- **SFRKC30AT4, SFRKC30.AT4, SFRKC30.AT4.7 (LQFP64)**:
+Features the new [KC30 rotary header][kc30].
+- **SFRKC30AT3 (LQFP48)**: Missing the original rotary-encoder header,
+but features the new [KC30 rotary header][kc30].
+- **SFRKC30.AT2 (QFN32)**: Missing the original rotary-encoder header,
+but features the new [KC30 rotary header][kc30].
+Also missing JC jumper location.
 
 Artery Goteks can be programmed via USB-DFU using Artery-specific
 software. A full guide can be found on [msx.org][artery-dfu].
@@ -61,3 +68,4 @@ model via JTAG, and header assignments.
 [issue-232]: https://www.github.com/keirf/FlashFloppy/issues/232
 [pport]: https://raw.githubusercontent.com/wiki/keirf/FlashFloppy//assets/pheader.jpg
 [artery-dfu]: https://www.msx.org/forum/msx-talk/hardware/goteks-with-new-guts
+[kc30]: Hardware-Mods#kc30-rotary-header

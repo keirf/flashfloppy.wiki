@@ -5,6 +5,7 @@
 - [OLED Display](#oled-display)
 - [On Screen Display (OSD)](#on-screen-display-osd)
 - [Rotary Encoder](#rotary-encoder)
+  - [KC30 Rotary Header](#kc30-rotary-header)
 - [Blackberry Trackball](#blackberry-trackball)
 - [Motor Signal](#motor-signal)
 - [Disk Change Reset](#disk-change-reset)
@@ -155,6 +156,8 @@ Troubleshooting:
 - **SFRC922AT3**: This PCB is missing the CLK/DT header. Instead
 the CLK/DT wires can be connected to pins PA13 (SWDIO)
 and PA14 (SWCLK) on the [programming port][pport].
+- **SFRKC30.AT2,AT3,AT4**: These models have an alternative header for
+connecting the rotary encoder. See [below](#kc30-rotary-header).
 - Directional controls are inverted: swap the A and B (aka CLK, DT) wires.
 - Four clicks are required to move a single step: specify
   `rotary=gray` in [FF.CFG][ffcfg]
@@ -162,6 +165,20 @@ and PA14 (SWCLK) on the [programming port][pport].
   - Connect + to 3.3V (marked in picture above); or
   - Remove pull-up resistors from the back of the PCB; or
   - Remove the encoder from the PCB and solder wires directly.
+
+### KC30 Rotary Header
+
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/FlashFloppy//assets/kc30.jpg">
+
+Recent [Artery-based Gotek models](Gotek-Compatibility#artery-mcus)
+have a new rotary-encoder header halfway along the length of the
+board, on the opposite side to the display header. The pins, as
+pictured above, can be connected to a rotary encoder as follows:
+```
+  n/c     CLK     +5V
+  SW      DT      GND
+ (JK)    (J8)
+```
 
 ## Blackberry Trackball
 

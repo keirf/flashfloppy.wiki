@@ -10,7 +10,7 @@ programming file contained in the FlashFloppy distribution.
 
 ### Update April 2021: New Artery Goteks
 
-The latest Goteks are using [Artery MCUs](Gotek-Compatibility#update-april-2021-artery-microcontrollers)
+The latest Goteks are using [Artery MCUs](Gotek-Compatibility#artery-mcus)
 which require Artery-specific DFU programming software. A full guide
 can be found on [msx.org][artery-dfu], or a video guide on
 [YouTube](http://www.youtube.com/watch?v=mvjgHGA9Gc8 "Artery USB DFU Programming").
