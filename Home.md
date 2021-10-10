@@ -14,15 +14,6 @@ like a real floppy drive but use disk images on a modern USB stick!
 modified and redistributed, but please read the [more detailed
 terms](Redistribution).
 
-### Donations
-
-FlashFloppy is a labour of love: working on it takes a **lot** of time
-and effort. Although it is [Free Software](Redistribution) and
-a pet project of mine, beer & coffee tokens will fuel me in the
-push onwards and upwards!
-
-For further information please see the [**Donations page**](Donations).
-
 ### Download
 - [**Download FlashFloppy**](Downloads)
 - [AutoSwap Amiga Games](https://github.com/keirf/FF_AutoSwap/wiki/Downloads)
@@ -50,7 +41,6 @@ For further information please see the [**Donations page**](Donations).
 - [Testing I/O Pins](Testing-IO-Pins)
 
 ### Support
-- [**Donations**](Donations)
 - [News](News)
 - [Redistribution](Redistribution)
 - [Project History](Project-History)

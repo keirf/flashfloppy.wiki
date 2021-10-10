@@ -25,7 +25,6 @@
 - [Testing I/O Pins](Testing-IO-Pins)
 
 ## Support
-- [**Donations**](Donations)
 - [News](News)
 - [Redistribution](Redistribution)
 - [Project History](Project-History)
