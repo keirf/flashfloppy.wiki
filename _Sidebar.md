@@ -1,8 +1,8 @@
 ## Download
 - [**Download FlashFloppy**](Downloads)
-- [AutoSwap Amiga Games](https://github.com/keirf/FF_AutoSwap/wiki/Downloads)
-- [On Screen Display (OSD)](https://github.com/keirf/FF_OSD/wiki)
-- [Image Library](https://github.com/keirf/FF_Images/blob/master/README.md)
+- [AutoSwap Amiga Games](https://github.com/keirf/flashfloppy-autoswap/wiki/Downloads)
+- [On Screen Display (OSD)](https://github.com/keirf/flashfloppy-osd/wiki)
+- [Image Library](https://github.com/keirf/flashfloppy-images/blob/master/README.md)
 
 ## Installation
 - [Gotek Compatibility](Gotek-Compatibility)

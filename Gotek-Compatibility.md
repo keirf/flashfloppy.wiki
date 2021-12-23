@@ -15,8 +15,8 @@ and buttons, which makes disk changes impossible unless you install
 your own alternatives. There also exist some older models with a
 two-digit LED display: although compatible, try to avoid these.
 
-<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/FlashFloppy//assets/gotek-34pin.jpg">
-<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/FlashFloppy//assets/gotek-three-button.jpg">
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/gotek-34pin.jpg">
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/gotek-three-button.jpg">
 
 ## Artery MCUs
 
@@ -64,8 +64,8 @@ However, see [#232][issue-232] for discussion of how to program this
 model via JTAG, and header assignments.
 ![FDD-UDD U144K](assets/u144k.jpg)
 
-[issue-155]: https://www.github.com/keirf/FlashFloppy/issues/155
-[issue-232]: https://www.github.com/keirf/FlashFloppy/issues/232
-[pport]: https://raw.githubusercontent.com/wiki/keirf/FlashFloppy//assets/pheader.jpg
+[issue-155]: https://www.github.com/keirf/flashfloppy/issues/155
+[issue-232]: https://www.github.com/keirf/flashfloppy/issues/232
+[pport]: https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/pheader.jpg
 [artery-dfu]: https://www.msx.org/forum/msx-talk/hardware/goteks-with-new-guts
 [kc30]: Hardware-Mods#kc30-rotary-header

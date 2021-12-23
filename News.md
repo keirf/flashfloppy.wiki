@@ -26,7 +26,7 @@ of FlashFloppy.
 most cheap Chinese encoders.
 
 [qd]: Quick-Disk
-[ffosd]: https://github.com/keirf/FF_OSD/wiki
+[ffosd]: https://github.com/keirf/flashfloppy-osd/wiki
 
 ## New Major Stable Release v2.12 (2nd June 2019)
 

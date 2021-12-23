@@ -256,7 +256,7 @@ the Shugart floppy interface, and thus require a jumper at position
 
 If you find that large file writes, and disk copies, to the Gotek drive
 cause "*Not Ready*" errors, then you should add `write-drain=eot` to
-your FF.CFG file ([#320](/keirf/FlashFloppy/issues/320)).
+your FF.CFG file ([#320](/keirf/flashfloppy/issues/320)).
 
 ## Atari ST
 
@@ -680,4 +680,4 @@ at MO and JC.
 [shugart-26]: http://www.cpcwiki.eu/forum/amstrad-cpc-hardware/gotek-(flashfloppy)-wiring-for-a-pcw9512
 [pcw-hack]: https://fabriziodivittorio.blogspot.com/2018/05/installazione-gotek-su-amstrad-pcw-9512.html
 [pcw-hw]: https://www.seasip.info/Unix/Joyce/hardware.pdf
-[psr1700]: https://github.com/keirf/FlashFloppy/issues/421
+[psr1700]: https://github.com/keirf/flashfloppy/issues/421

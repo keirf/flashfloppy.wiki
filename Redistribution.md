@@ -12,4 +12,4 @@ file on your selling page. For example:
 - FlashFloppy is free software. For more information see the
   [license][COPYING].
 
-[COPYING]: https://github.com/keirf/FlashFloppy/blob/master/COPYING
+[COPYING]: https://github.com/keirf/flashfloppy/blob/master/COPYING

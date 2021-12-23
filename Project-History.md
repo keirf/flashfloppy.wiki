@@ -58,4 +58,4 @@ From this point on the [RELEASE NOTES][release_notes] tell the ongoing story.
 [hxc_sel]: https://github.com/jfdelnero/HXCFE_file_selector
 [hxc_protocol]: http://hxc2001.com/download/floppy_drive_emulator/SDCard_HxC_Floppy_Emulator_Direct_Access_mode.pdf
 [hxc_format]: http://hxc2001.com/download/floppy_drive_emulator/SDCard_HxC_Floppy_Emulator_HXCSDFE_CFG_file.pdf
-[release_notes]: https://github.com/keirf/FlashFloppy/blob/master/RELEASE_NOTES
+[release_notes]: https://github.com/keirf/flashfloppy/blob/master/RELEASE_NOTES

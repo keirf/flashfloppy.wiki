@@ -175,10 +175,10 @@ writes. Generally they are intended for archiving rather than emulation.
   image: A pre-formatted Cannon Fodder save disk is provided in the
   [FlashFloppy Image Library][ff-lib] ([**Cannon_Fodder_Save.hfe**][ff-cf]).
 
-[ff-cf]: https://github.com/keirf/FF_Images/raw/master/Amiga/Cannon_Fodder_Save.hfe
-[ff-blank]: https://github.com/keirf/FF_Images/raw/master/Amiga/Blank_AmigaDOS.hfe
-[ff-lib]: https://github.com/keirf/FF_Images/blob/master/README.md
-[issue-tracker]: https://github.com/keirf/FlashFloppy/issues
+[ff-cf]: https://github.com/keirf/flashfloppy-images/raw/master/Amiga/Cannon_Fodder_Save.hfe
+[ff-blank]: https://github.com/keirf/flashfloppy-images/raw/master/Amiga/Blank_AmigaDOS.hfe
+[ff-lib]: https://github.com/keirf/flashfloppy-images/blob/master/README.md
+[issue-tracker]: https://github.com/keirf/flashfloppy/issues
 [facebook]: https://www.facebook.com/groups/flashfloppy/
 [xcopy]: http://jope.fi/xcopy/
 [atk]: https://github.com/keirf/Amiga-Stuff/blob/master/README.md

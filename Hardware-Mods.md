@@ -124,7 +124,7 @@ configuration in [FF.CFG][ffcfg] to avoid a mangled display output:
 ## On Screen Display (OSD)
 
 FlashFloppy supports On Screen Display via the
-[FF OSD hardware project](https://github.com/keirf/FF_OSD/wiki). FF OSD
+[FF OSD hardware project](https://github.com/keirf/flashfloppy-osd/wiki). FF OSD
 is connected in the same way as an OLED display. Indeed it can be connected
 *alongside* an existing OLED display giving you two simultaneous displays.
 
@@ -168,7 +168,7 @@ connecting the rotary encoder. See [below](#kc30-rotary-header).
 
 ### KC30 Rotary Header
 
-<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/FlashFloppy//assets/kc30.jpg">
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/kc30.jpg">
 
 Recent [Artery-based Gotek models](Gotek-Compatibility#artery-mcus)
 have a new rotary-encoder header halfway along the length of the
@@ -337,4 +337,4 @@ extra circuitry (eg. pull-up resistor and an open-drain MOSFET to
 invert the switch signal).
 
 [ffcfg]: FF.CFG-Configuration-File
-[pport]: https://raw.githubusercontent.com/wiki/keirf/FlashFloppy//assets/pheader.jpg
+[pport]: https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/pheader.jpg

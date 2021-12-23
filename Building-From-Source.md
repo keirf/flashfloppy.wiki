@@ -19,8 +19,8 @@ To install the prerequisites:
 
 To build the FlashFloppy firmware:
 ```
- # git clone https://github.com/keirf/FlashFloppy.git
- # cd FlashFloppy
+ # git clone https://github.com/keirf/flashfloppy.git
+ # cd flashfloppy
  # make dist
 ```
 
@@ -47,4 +47,4 @@ FlashFloppy distribution zip file from the following command line:
  # docker run -v $(pwd):/output --rm -ti planeturban/docker-flashfloppy
 ```
 
-[ci]: https://github.com/keirf/FlashFloppy/blob/master/.github/workflows/ci.yml
+[ci]: https://github.com/keirf/flashfloppy/blob/master/.github/workflows/ci.yml

@@ -27,8 +27,8 @@ initial programming, you can simply use short lengths of hookup
 wire. In doing so, ensure the exposed ends of your wires are not
 touching each other.
 
-<img width="50%" src="https://raw.githubusercontent.com/wiki/keirf/FlashFloppy//assets/usb-programming.png">
-<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/FlashFloppy//assets/usb-programming-headers.jpg">
+<img width="50%" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/usb-programming.png">
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/usb-programming-headers.jpg">
 
 ### Windows
 
