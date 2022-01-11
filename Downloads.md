@@ -1,7 +1,7 @@
 ## Latest Releases
 
 - **v3.29 (Stable)**: [(Download)][v3.29-zip] [(Notes)][v3.29-notes]
-- **v4.3a (Experimental)**: [(Download)][v4.3a-zip] [(Notes)][v4.3a-notes]
+- **v4.4a (Experimental)**: [(Download)][v4.4a-zip] [(Notes)][v4.4a-notes]
 (**WARNING:** Alpha release, for testing only!)
 
 1. [**Download**][v3.29-zip] the ZIP file
@@ -22,6 +22,7 @@ provide test feedback!
 ## Selected Old Releases
 
 ### v4 Development
+- **v4.3a**: [(Download)][v4.3a-zip] [(Notes)][v4.3a-notes]
 - **v4.2a**: [(Download)][v4.2a-zip] [(Notes)][v4.2a-notes]
 - **v4.1a**: [(Download)][v4.1a-zip] [(Notes)][v4.1a-notes]
 - **v4.0a**: [(Download)][v4.0a-zip] [(Notes)][v4.0a-notes]
@@ -89,6 +90,9 @@ provide test feedback!
 - **v0.7.4a**: [(Download)][v0.7.4a-zip]
 
 You can also browse through all available releases [here][all].
+
+[v4.4a-zip]: https://github.com/keirf/flashfloppy/releases/download/v4.4a/flashfloppy-v4.4a.zip
+[v4.4a-notes]: https://github.com/keirf/flashfloppy/releases/tag/v4.4a
 
 [v4.3a-zip]: https://github.com/keirf/flashfloppy/releases/download/v4.3a/flashfloppy-v4.3a.zip
 [v4.3a-notes]: https://github.com/keirf/flashfloppy/releases/tag/v4.3a

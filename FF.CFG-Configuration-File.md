@@ -80,6 +80,11 @@ Default values are marked by asterisk.
   - **yes**: Forcibly write-protect images
   - **no**: Respect the FAT read-only attribute
 
+- **max-cyl** = 0-255 (255*)
+  - Maximum cylinder that can be stepped to
+  - 255 is required for access to Direct Access mode
+    - DA mode is used by image-selector utilities and Autoswap games
+
 - **side-select-glitch-filter** = 0-255 (0*)
   - Filter glitches in the SIDE-select signal shorter than N microseconds
   - Useful on some old hardware (eg. CP/M systems)

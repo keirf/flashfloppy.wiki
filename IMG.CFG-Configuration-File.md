@@ -50,6 +50,10 @@ Image-scope parameters apply to whole disk images. They cannot appear in a
 - **heads** = 1-2 (**Mandatory**)
   - Number of heads (aka sides)
 
+- **step** = 1-255 (1*)
+  - Number of drive-head steps between cylinders
+  - For example: *step=2* simulates a 40-cyl disk in an 80-cyl drive
+
 - **file-layout** = interleaved* | sequential | reverse-sideN | sides-swapped
   - Image file track layout
   - Multiple values can be specified, separated by commas (eg. *sequential,reverse-side1*)
