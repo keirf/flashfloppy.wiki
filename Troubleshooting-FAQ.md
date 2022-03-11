@@ -34,6 +34,10 @@ inserted upside down, or because of a non-standard connector (eg
 Amstrad CPC, Spectrum +3). Either way you fed 12 volts to the
 Gotek. It usually survives, but USB sticks are instantly killed.
 
+- **My Gotek doesn't seem to recognise jumper JC**
+  - If your Gotek is model SFRKC30.AT2 then it is missing jumper position
+JC. Instead you will need to specify IBM PC interface mode in FF.CFG.
+
 - **I've tried everything! FlashFloppy isn't working right!**
   - You may want to [raise an issue][issue-tracker] to receive further help.
 Things to try first:

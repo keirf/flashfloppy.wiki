@@ -36,7 +36,8 @@ Features the new [KC30 rotary header][kc30].
 but features the new [KC30 rotary header][kc30].
 - **SFRKC30.AT2 (QFN32)**: Missing the original rotary-encoder header,
 but features the new [KC30 rotary header][kc30].
-Also missing JC jumper location.
+Also missing JC jumper location: PC interface mode can be specified
+only via FF.CFG.
 
 Artery Goteks can be programmed via USB-DFU using Artery-specific
 software. A full guide can be found on [msx.org][artery-dfu].
