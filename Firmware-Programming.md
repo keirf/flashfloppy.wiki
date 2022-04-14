@@ -1,4 +1,8 @@
-The first installation of this firmware onto Gotek can be done either
+**NOTE: If you have FlashFloppy installed on your Gotek, you do not
+need to follow these steps.** Instead perform a [Firmware
+Update](Firmware-Update).
+
+The first installation of FlashFloppy firmware onto Gotek must be done either
 by [USB](#method-1-usb-programming) or [serial](#method-2-serial-programming)
 link to a host PC.
 
