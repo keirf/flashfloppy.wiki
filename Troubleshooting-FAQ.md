@@ -6,25 +6,17 @@
 
 ## General
 
-- **My Gotek will only display 'F-F'**
+- **My Gotek will only display 'F-F' or 'FlashFloppy'**
   - This is the default display if a valid USB stick is not inserted.
   If you have inserted a stick then either FlashFloppy does not
   recognise it (try another stick) or the stick is not suitably
   formatted -- be sure that the stick is FAT32 formatted.
 
-- **My Gotek will only display 'FlashFloppy' and version number**
-  - This is equivalent to the above problem, but with an LCD/OLED display.
-  See answer above.
-  
-- **My Gotek will only display 'UPD'**
+- **My Gotek will only display 'UPD' or 'FF Update Flash'**
   - FlashFloppy is stuck in its update bootloader. This is usually because
   you have a short from jumper JA to ground. Check that jumpers are installed
   correctly at the rear of the Gotek. Also check the underside of the Gotek
   PCB for shorts (eg. solder blobs).
-
-- **My Gotek will only display 'FF Update Flash'**
-  - This is equivalent to the above problem, but with an LCD/OLED display.
-  See answer above.
   
 - **My Gotek does not recognise any USB stick that I insert, and then
 afterwards they all fail to work even in a PC**
@@ -39,12 +31,13 @@ Gotek. It usually survives, but USB sticks are instantly killed.
 JC. Instead you will need to specify IBM PC interface mode in FF.CFG.
 
 - **I've tried everything! FlashFloppy isn't working right!**
-  - You may want to [raise an issue][issue-tracker] to receive further help.
-Things to try first:
-       1. Ensure you are running the latest version of FlashFloppy.
-       2. Carefully check your FF.CFG file.
+  - Please make sure you try the following things:
+       1. Ensure you are running the latest **stable** version of FlashFloppy.
+       2. Carefully check your FF.CFG file, if you have one.
        3. Reset the Gotek to [Factory Defaults](FF.CFG-Configuration-File#resetting-to-factory-default-configuration).
        4. Try a different USB drive.
+  - If you are still stuck you may want to [raise an issue][issue-tracker]
+  to receive further help.
 
 ## OLED Displays
 
