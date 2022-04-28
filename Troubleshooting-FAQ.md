@@ -1,5 +1,6 @@
 - [General](#general)
 - [OLED Displays](#oled-displays)
+- [On Screen Display (OSD)](#on-screen-display-osd)
 - [Commodore Amiga](#commodore-amiga)
 - [Raw Images (IMG/IMA)](#raw-images-imgima)
 - [Image Formats](#image-formats)
@@ -67,6 +68,14 @@ JC. Instead you will need to specify IBM PC interface mode in FF.CFG.
   correctly, raise a ticket on the [issue tracker][issue-tracker], or
   raise a question on the [Facebook group][facebook].
 
+
+## On Screen Display (OSD)
+
+- **I have connected an OSD board as display output, but I see no output
+from FlashFloppy**
+  - This can be caused by incorrect display configuration.
+  - Remove FF.CFG, or set `display-type=auto` in FF.CFG.
+  - Reset the Gotek to [Factory Defaults](FF.CFG-Configuration-File#resetting-to-factory-default-configuration).
 
 ## Commodore Amiga
 
