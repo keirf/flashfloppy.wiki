@@ -27,7 +27,8 @@ The Quick Disk firmware requires a jumper at location **MO**. The usual
 drive-select positions S0 and S1 are unused and should not be jumpered.
 
 Roland hosts (eg. MKS-100, MT-100, S-10) additionally require a jumper
-at **JC**.
+at **JC**. An alternative to strapping JC is to set `interface=ibmpc`
+in FF.CFG; particularly useful on Gotek models missing that jumper location.
 
 ### Connecting to the Quick Disk Host
 

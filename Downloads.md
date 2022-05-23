@@ -1,94 +1,95 @@
 ## Latest Releases
 
-- **v3.30 (Stable)**: [(Download)][v3.30-zip] [(Notes)][v3.30-notes]
-- **v4.4a (Experimental)**: [(Download)][v4.4a-zip] [(Notes)][v4.4a-notes]
+- **3.31 (Stable)**: [(Download)][3.31-zip] [(Notes)][3.31-notes]
+- **4.4a (Experimental)**: [(Download)][v4.4a-zip] [(Notes)][v4.4a-notes]
 (**WARNING:** Alpha release, for testing only!)
 
-1. [**Download**][v3.30-zip] the ZIP file
+1. [**Download**][3.31-zip] the ZIP file
 2. [**Program**](Firmware-Programming) a brand new
    [Gotek](Gotek-Compatibility); or
 3. [**Update**](Firmware-Update) an existing install
 
 ## Stable vs Experimental
 
-- v3.x release series is well tested and has sufficient features for the
+- 3.x release series is well tested and has sufficient features for the
 majority of users.
-- v4.x is the development series containing major new
+- 4.x is the development series containing major new
 features and design changes, including all-new asynchronous I/O handling.
 
-Use v4.x if you need or love the latest features, or you would like to
+Use 4.x if you need or love the latest features, or you would like to
 provide test feedback!
 
 ## Selected Old Releases
 
-### v4 Development
-- **v4.3a**: [(Download)][v4.3a-zip] [(Notes)][v4.3a-notes]
-- **v4.2a**: [(Download)][v4.2a-zip] [(Notes)][v4.2a-notes]
-- **v4.1a**: [(Download)][v4.1a-zip] [(Notes)][v4.1a-notes]
-- **v4.0a**: [(Download)][v4.0a-zip] [(Notes)][v4.0a-notes]
+### 4.x Development
+- **4.3a**: [(Download)][v4.3a-zip] [(Notes)][v4.3a-notes]
+- **4.2a**: [(Download)][v4.2a-zip] [(Notes)][v4.2a-notes]
+- **4.1a**: [(Download)][v4.1a-zip] [(Notes)][v4.1a-notes]
+- **4.0a**: [(Download)][v4.0a-zip] [(Notes)][v4.0a-notes]
 
-### Stable
-- **v3.29**: [(Download)][v3.29-zip] [(Notes)][v3.29-notes]
-- **v3.28**: [(Download)][v3.28-zip] [(Notes)][v3.28-notes]
-- **v3.25**: [(Download)][v3.25-zip] [(Notes)][v3.25-notes]
-- **v3.23**: [(Download)][v3.23-zip] [(Notes)][v3.23-notes]
-- **v3.22**: [(Download)][v3.22-zip] [(Notes)][v3.22-notes]
-- **v3.21**: [(Download)][v3.21-zip] [(Notes)][v3.21-notes]
-- **v3.20**: [(Download)][v3.20-zip] [(Notes)][v3.20-notes]
-- **v3.19**: [(Download)][v3.19-zip] [(Notes)][v3.19-notes]
-- **v3.18**: [(Download)][v3.18-zip] [(Notes)][v3.18-notes]
-- **v3.17**: [(Download)][v3.17-zip] [(Notes)][v3.17-notes]
-- **v3.16**: [(Download)][v3.16-zip] [(Notes)][v3.16-notes]
-- **v3.15**: [(Download)][v3.15-zip] [(Notes)][v3.15-notes]
-- **v2.14**: [(Download)][v2.14-zip] [(Notes)][v2.14-notes]
-- **v2.13**: [(Download)][v2.13-zip] [(Notes)][v2.13-notes]
-- **v2.12**: [(Download)][v2.12-zip] [(Notes)][v2.12-notes]
-- **v1.2**: [(Download)][v1.2-zip] [(Notes)][v1.2-notes]
-- **v1.1**: [(Download)][v1.1-zip] [(Notes)][v1.1-notes]
-- **v1.0**: [(Download)][v1.0-zip] [(Notes)][v1.0-notes]
+### 3.x Stable
+- **3.30**: [(Download)][v3.30-zip] [(Notes)][v3.30-notes]
+- **3.29**: [(Download)][v3.29-zip] [(Notes)][v3.29-notes]
+- **3.28**: [(Download)][v3.28-zip] [(Notes)][v3.28-notes]
+- **3.25**: [(Download)][v3.25-zip] [(Notes)][v3.25-notes]
+- **3.23**: [(Download)][v3.23-zip] [(Notes)][v3.23-notes]
+- **3.22**: [(Download)][v3.22-zip] [(Notes)][v3.22-notes]
+- **3.21**: [(Download)][v3.21-zip] [(Notes)][v3.21-notes]
+- **3.20**: [(Download)][v3.20-zip] [(Notes)][v3.20-notes]
+- **3.19**: [(Download)][v3.19-zip] [(Notes)][v3.19-notes]
+- **3.18**: [(Download)][v3.18-zip] [(Notes)][v3.18-notes]
+- **3.17**: [(Download)][v3.17-zip] [(Notes)][v3.17-notes]
+- **3.16**: [(Download)][v3.16-zip] [(Notes)][v3.16-notes]
+- **3.15**: [(Download)][v3.15-zip] [(Notes)][v3.15-notes]
+- **2.14**: [(Download)][v2.14-zip] [(Notes)][v2.14-notes]
+- **2.13**: [(Download)][v2.13-zip] [(Notes)][v2.13-notes]
+- **2.12**: [(Download)][v2.12-zip] [(Notes)][v2.12-notes]
+- **1.2**: [(Download)][v1.2-zip] [(Notes)][v1.2-notes]
+- **1.1**: [(Download)][v1.1-zip] [(Notes)][v1.1-notes]
+- **1.0**: [(Download)][v1.0-zip] [(Notes)][v1.0-notes]
 
-### v3 Development
-- **v3.14a**: [(Download)][v3.14a-zip] [(Notes)][v3.14a-notes]
-- **v3.13a**: [(Download)][v3.13a-zip] [(Notes)][v3.13a-notes]
-- **v3.12a**: [(Download)][v3.12a-zip] [(Notes)][v3.12a-notes]
-- **v3.11a**: [(Download)][v3.11a-zip] [(Notes)][v3.11a-notes]
-- **v3.9a**: [(Download)][v3.9a-zip] [(Notes)][v3.9a-notes]
-- **v3.8a**: [(Download)][v3.8a-zip] [(Notes)][v3.8a-notes]
-- **v3.7a**: [(Download)][v3.7a-zip] [(Notes)][v3.7a-notes]
-- **v3.5a**: [(Download)][v3.5a-zip] [(Notes)][v3.5a-notes]
-- **v3.4a**: [(Download)][v3.4a-zip] [(Notes)][v3.4a-notes]
-- **v3.3a**: [(Download)][v3.3a-zip] [(Notes)][v3.3a-notes]
-- **v3.2a**: [(Download)][v3.2a-zip] [(Notes)][v3.2a-notes]
-- **v3.1a**: [(Download)][v3.1a-zip] [(Notes)][v3.1a-notes]
-- **v3.0a**: [(Download)][v3.0a-zip] [(Notes)][v3.0a-notes]
+### 3.x Development
+- **3.14a**: [(Download)][v3.14a-zip] [(Notes)][v3.14a-notes]
+- **3.13a**: [(Download)][v3.13a-zip] [(Notes)][v3.13a-notes]
+- **3.12a**: [(Download)][v3.12a-zip] [(Notes)][v3.12a-notes]
+- **3.11a**: [(Download)][v3.11a-zip] [(Notes)][v3.11a-notes]
+- **3.9a**: [(Download)][v3.9a-zip] [(Notes)][v3.9a-notes]
+- **3.8a**: [(Download)][v3.8a-zip] [(Notes)][v3.8a-notes]
+- **3.7a**: [(Download)][v3.7a-zip] [(Notes)][v3.7a-notes]
+- **3.5a**: [(Download)][v3.5a-zip] [(Notes)][v3.5a-notes]
+- **3.4a**: [(Download)][v3.4a-zip] [(Notes)][v3.4a-notes]
+- **3.3a**: [(Download)][v3.3a-zip] [(Notes)][v3.3a-notes]
+- **3.2a**: [(Download)][v3.2a-zip] [(Notes)][v3.2a-notes]
+- **3.1a**: [(Download)][v3.1a-zip] [(Notes)][v3.1a-notes]
+- **3.0a**: [(Download)][v3.0a-zip] [(Notes)][v3.0a-notes]
 
-### v2 Development
-- **v2.10a**: [(Download)][v2.10a-zip] [(Notes)][v2.10a-notes]
-- **v2.8a**: [(Download)][v2.8a-zip] [(Notes)][v2.8a-notes]
-- **v2.7a**: [(Download)][v2.7a-zip] [(Notes)][v2.7a-notes]
-- **v2.6a**: [(Download)][v2.6a-zip] [(Notes)][v2.6a-notes]
-- **v2.4a**: [(Download)][v2.4a-zip] [(Notes)][v2.4a-notes]
-- **v2.1a**: [(Download)][v2.1a-zip] [(Notes)][v2.1a-notes]
-- **v2.0a**: [(Download)][v2.0a-zip] [(Notes)][v2.0a-notes]
+### 2.x Development
+- **2.10a**: [(Download)][v2.10a-zip] [(Notes)][v2.10a-notes]
+- **2.8a**: [(Download)][v2.8a-zip] [(Notes)][v2.8a-notes]
+- **2.7a**: [(Download)][v2.7a-zip] [(Notes)][v2.7a-notes]
+- **2.6a**: [(Download)][v2.6a-zip] [(Notes)][v2.6a-notes]
+- **2.4a**: [(Download)][v2.4a-zip] [(Notes)][v2.4a-notes]
+- **2.1a**: [(Download)][v2.1a-zip] [(Notes)][v2.1a-notes]
+- **2.0a**: [(Download)][v2.0a-zip] [(Notes)][v2.0a-notes]
 
 ### Older
-- **v0.15**: [(Download)][v0.15-zip] [(Notes)][v0.15-notes]
-- **v0.14**: [(Download)][v0.14-zip] [(Notes)][v0.14-notes]
-- **v0.11**: [(Download)][v0.11-zip] [(Notes)][v0.11-notes]
-- **v0.10**: [(Download)][v0.10-zip] [(Notes)][v0.10-notes]
-- **v0.9.30a**: [(Download)][v0.9.30a-zip] [(Notes)][v0.9.30a-notes]
-- **v0.9.28a**: [(Download)][v0.9.28a-zip] [(Notes)][v0.9.28a-notes]
-- **v0.9.26a**: [(Download)][v0.9.26a-zip] [(Notes)][v0.9.26a-notes]
-- **v0.9.24a**: [(Download)][v0.9.24a-zip] [(Notes)][v0.9.24a-notes]
-- **v0.9.22a**: [(Download)][v0.9.22a-zip] [(Notes)][v0.9.22a-notes]
-- **v0.9.20a**: [(Download)][v0.9.20a-zip] [(Notes)][v0.9.20a-notes]
-- **v0.9.18a**: [(Download)][v0.9.18a-zip] [(Notes)][v0.9.18a-notes]
-- **v0.9.16a**: [(Download)][v0.9.16a-zip] [(Notes)][v0.9.16a-notes]
-- **v0.9.14a**: [(Download)][v0.9.14a-zip] [(Notes)][v0.9.14a-notes]
-- **v0.9.12a**: [(Download)][v0.9.12a-zip] [(Notes)][v0.9.12a-notes]
-- **v0.9.6a**: [(Download)][v0.9.6a-zip] [(Notes)][v0.9.6a-notes]
-- **v0.8.8a**: [(Download)][v0.8.8a-zip]
-- **v0.7.4a**: [(Download)][v0.7.4a-zip]
+- **0.15**: [(Download)][v0.15-zip] [(Notes)][v0.15-notes]
+- **0.14**: [(Download)][v0.14-zip] [(Notes)][v0.14-notes]
+- **0.11**: [(Download)][v0.11-zip] [(Notes)][v0.11-notes]
+- **0.10**: [(Download)][v0.10-zip] [(Notes)][v0.10-notes]
+- **0.9.30a**: [(Download)][v0.9.30a-zip] [(Notes)][v0.9.30a-notes]
+- **0.9.28a**: [(Download)][v0.9.28a-zip] [(Notes)][v0.9.28a-notes]
+- **0.9.26a**: [(Download)][v0.9.26a-zip] [(Notes)][v0.9.26a-notes]
+- **0.9.24a**: [(Download)][v0.9.24a-zip] [(Notes)][v0.9.24a-notes]
+- **0.9.22a**: [(Download)][v0.9.22a-zip] [(Notes)][v0.9.22a-notes]
+- **0.9.20a**: [(Download)][v0.9.20a-zip] [(Notes)][v0.9.20a-notes]
+- **0.9.18a**: [(Download)][v0.9.18a-zip] [(Notes)][v0.9.18a-notes]
+- **0.9.16a**: [(Download)][v0.9.16a-zip] [(Notes)][v0.9.16a-notes]
+- **0.9.14a**: [(Download)][v0.9.14a-zip] [(Notes)][v0.9.14a-notes]
+- **0.9.12a**: [(Download)][v0.9.12a-zip] [(Notes)][v0.9.12a-notes]
+- **0.9.6a**: [(Download)][v0.9.6a-zip] [(Notes)][v0.9.6a-notes]
+- **0.8.8a**: [(Download)][v0.8.8a-zip]
+- **0.7.4a**: [(Download)][v0.7.4a-zip]
 
 You can also browse through all available releases [here][all].
 
@@ -106,6 +107,9 @@ You can also browse through all available releases [here][all].
 
 [v4.0a-zip]: https://github.com/keirf/flashfloppy/releases/download/v4.0a/flashfloppy-v4.0a.zip
 [v4.0a-notes]: https://github.com/keirf/flashfloppy/releases/tag/v4.0a
+
+[3.31-zip]: https://github.com/keirf/flashfloppy/releases/download/v3.31/flashfloppy-3.31.zip
+[3.31-notes]: https://github.com/keirf/flashfloppy/releases/tag/v3.31
 
 [v3.30-zip]: https://github.com/keirf/flashfloppy/releases/download/v3.30/flashfloppy-v3.30.zip
 [v3.30-notes]: https://github.com/keirf/flashfloppy/releases/tag/v3.30

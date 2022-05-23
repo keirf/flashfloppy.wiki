@@ -55,8 +55,8 @@ downloaded via your package manager (Linux), or Homebrew (on
 macOS). Programming is then as simple as (for v3.23 in this example):
 
 ```
-sudo dfu-util -a 0 -s :unprotect:force -D FF_Gotek-v3.23.dfu
-sudo dfu-util -a 0 -D FF_Gotek-v3.23.dfu
+sudo dfu-util -a 0 -s :unprotect:force -D dfu/flashfloppy-stm32f105-3.31.dfu
+sudo dfu-util -a 0 -D dfu/flashfloppy-stm32f105-3.31.dfu
 ```
 
 The first line is only needed if the Gotek Flash is read-protected (this
@@ -115,7 +115,7 @@ then use stm32flash to do the programming (for v0.10 in this example):
 
 ```
  # sudo stm32flash -k /dev/ttyUSB0
- # sudo stm32flash -vw FF_Gotek-v0.10.hex /dev/ttyUSB0
+ # sudo stm32flash -vw hex/flashfloppy-stm32f105-3.31.hex /dev/ttyUSB0
 ```
 
 ### Troubleshooting

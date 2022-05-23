@@ -216,6 +216,7 @@ Default values are marked by asterisk.
     - **-inverse**: Inverse/reverse video (black text on white background)
     - **-ztech**: ZHONGJY_TECH 2.23" 128x32 SSD1305 OLED display
       - Must be explicitly configured as cannot be automatically detected
+    - **-slow**: Run I2C bus slower (may fix glitchy OLED)
 
 - **oled-font** = 6x13* | 8x16
   - Select 6px- or 8px-wide OLED display font
