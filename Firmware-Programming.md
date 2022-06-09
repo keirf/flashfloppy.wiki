@@ -8,9 +8,12 @@ link to a host PC.
 
 ## Method 1: USB Programming
 
-This method requires a USB-A to USB-A cable, a pair of jumper wires to
+This method requires a suitable USB cable, a pair of jumper wires to
 configure the programming header of the Gotek, and the ***.dfu**
 programming file contained in the FlashFloppy distribution.
+
+You will require a USB-A to USB-A cable, or USB-C to USB-A if your host
+has a USB-C port.
 
 ### Update April 2021: New Artery Goteks
 
@@ -48,7 +51,7 @@ skipped.
 Firstly, set the programming jumpers as described above, and detailed in the Windows tutorial
 video. Ignore the rest of the video, which is Windows-specific.
 
-Connect the Gotek to your host using a USB-A to USB-A cable. 
+Connect the Gotek to your host using a suitable USB cable. 
 
 Programming requires the `dfu-util` command-line tool which can be
 downloaded via your package manager (Linux), or Homebrew (on
