@@ -59,11 +59,12 @@ This gives a total of eight possible jumper/ribbon configurations to
 try, and there are further instructions for certain specific systems
 listed below.
 
-A final note: In most cases FlashFloppy requires a straight floppy
-cable with no 'twist' between the connectors. If you do use a twisted
-cable, you should jumper MO instead of S0. The exception is the one
-case that the twist was designed for: connecting FlashFloppy as Drive
-B to a PC-compatible floppy header.
+A final note: In most cases **except** when connecting to an IBM PC,
+FlashFloppy requires a straight floppy cable with no 'twist' between
+the connectors. If you do use a twisted cable, you should jumper MO
+instead of S0. The exception is the one case that the twist was
+designed for: connecting FlashFloppy as Drive A to an IBM PC or
+compatible.
 
 ## Acorn Archimedes
 
