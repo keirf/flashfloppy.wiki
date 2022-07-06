@@ -2,11 +2,72 @@
 need to follow these steps.** Instead perform a [Firmware
 Update](Firmware-Update).
 
-The first installation of FlashFloppy firmware onto Gotek must be done either
-by [USB](#method-1-usb-programming) or [serial](#method-2-serial-programming)
-link to a host PC.
+The firmware programming process depends on which
+[type of microcontroller](Gotek-Models#microcontroller-options)
+is inside your Gotek: [Artery](#artery-microcontrollers), or
+[STM32](#stm32-microcontrollers).
 
-## Method 1: USB Programming
+## Artery Microcontrollers
+
+To flash the Gotek you will need a special USB cable with USB-A
+connectors on both ends, or a USB-C to USB-A if your host has a USB-C
+port. Before connecting the USB cable you need to strap the Boot
+jumper to enter programming mode.
+As the jumper pins are not installed by default, you may need to use
+a wire to short the two leftmost pads on the programming header:
+
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/artery_fp/001.jpg">
+
+Download the drivers and programming utility from the [Artery
+website][artery-isp]. Unpack the archive and install the
+drivers by running the file **Artery_DFU_DriverInstall.exe** from the
+**Artery_DFU_DriverInstall** folder. After the drivers are installed,
+connect the Gotek via USB and run the programming utility
+**ArteryISPProgrammer.exe** from the **Artery ISP Programmer**
+folder. At the initial screen select **USB DFU** for the Port Type and
+check that the Gotek has been found:
+
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/artery_fp/002.jpg">
+
+Click the **Next** button until you get to a screen with many options:
+
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/artery_fp/003.jpg">
+
+Now we need to erase the old firmware and disable Flash protection. Select the
+**Enable/Disable Protection** option and click **Next**. A warning will be
+shown about completely erasing the flash memory. Click **Yes**. In the new
+window you will see the process of flash memory erasing and the
+results. If everything goes well, the interface will look like this:
+
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/artery_fp/004.jpg">
+
+Click **Back** and choose **Download to device**. Then click **Add** and select
+the appropriate HEX file from the Flashfloppy release archive (`3.34`
+can be replaced by the latest version):
+* AT32F415 MCU: `flashfloppy-stm105-at415-3.34.hex`
+* AT32F435 MCU: `flashfloppy-at435-3.34.hex`
+
+Optionally select the **Verify after download** option. Do not
+enable any read or write protections! The interface should now look
+like this:
+
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/artery_fp/005.jpg">
+
+Check everything and click **Next**. There will be another warning about
+your firmware being unsafe if you don't enable the read
+protection. Just ignore it and click **Ok**. In the new window you
+will see the flashing and verification process and the result of the
+firmware upload. If everything goes well, the interface will look like
+this:
+
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/artery_fp/006.jpg">
+
+Programming is complete: You can disconnect the Gotek and remove the 
+programming jumper.
+
+## STM32 Microcontrollers
+
+### STM32 Method 1: USB Programming
 
 This method requires a suitable USB cable, a pair of jumper wires to
 configure the programming header of the Gotek, and the ***.dfu**
@@ -15,15 +76,7 @@ programming file contained in the FlashFloppy distribution.
 You will require a USB-A to USB-A cable, or USB-C to USB-A if your host
 has a USB-C port.
 
-### Update April 2021: New Artery Goteks
-
-The latest Goteks are using [Artery MCUs](Gotek-Models#artery-at32f415)
-which require Artery-specific DFU programming software. A full guide
-can be found on [msx.org][artery-dfu], or a video guide on
-[YouTube](http://www.youtube.com/watch?v=mvjgHGA9Gc8 "Artery USB DFU Programming").
-
-
-### USB Programming Setup
+#### USB Programming Setup
 
 To configure the programming header of the Gotek, temporarily place
 jumper wires across the following pin pairs: **Boot**-**3V** and
@@ -37,16 +90,16 @@ touching each other.
 <img width="50%" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/usb-programming.png">
 <img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/usb-programming-headers.jpg">
 
-### Windows
+#### Windows
 
 For more details watch the following Youtube video. **Note:** The
-***.dfu** file is now included in the FlashFloppy distribution; there
-is no need to create it from the ***.hex** file and those steps can be
-skipped.
+required **flashfloppy-stm105-at415-\<ver\>.dfu** file is now included
+in the FlashFloppy distribution; there is no need to create it from
+the ***.hex** file and those steps can be skipped.
 
 [![Flash Gotek without Serial Adapter](http://img.youtube.com/vi/yUOyZB9cro4/0.jpg)](http://www.youtube.com/watch?v=yUOyZB9cro4 "Flash Gotek without Serial Adapter")
 
-### Linux / Mac
+#### Linux / Mac
 
 Firstly, set the programming jumpers as described above, and detailed in the Windows tutorial
 video. Ignore the rest of the video, which is Windows-specific.
@@ -58,8 +111,8 @@ downloaded via your package manager (Linux), or Homebrew (on
 macOS). Programming is then as simple as (for v3.23 in this example):
 
 ```
-sudo dfu-util -a 0 -s :unprotect:force -D dfu/flashfloppy-stm32f105-3.31.dfu
-sudo dfu-util -a 0 -D dfu/flashfloppy-stm32f105-3.31.dfu
+sudo dfu-util -a 0 -s :unprotect:force -D dfu/flashfloppy-stm105-at415-3.34.dfu
+sudo dfu-util -a 0 -D dfu/flashfloppy-stm105-at415-3.34.dfu
 ```
 
 The first line is only needed if the Gotek Flash is read-protected (this
@@ -72,9 +125,8 @@ macOS. In some cases this can be solved by connecting via an external
 USB hub.
 
 [an2606]: http://www.st.com/resource/en/application_note/cd00167594.pdf
-[artery-dfu]: https://www.msx.org/forum/msx-talk/hardware/goteks-with-new-guts
 
-## Method 2: Serial Programming
+### STM32 Method 2: Serial Programming
 
 A nice video summary of this method using programming software on
 Windows is available on Youtube courtesy of Kris Cochrane. It also
@@ -118,10 +170,10 @@ then use stm32flash to do the programming (for v0.10 in this example):
 
 ```
  # sudo stm32flash -k /dev/ttyUSB0
- # sudo stm32flash -vw hex/flashfloppy-stm32f105-3.31.hex /dev/ttyUSB0
+ # sudo stm32flash -vw hex/flashfloppy-stm105-at415-3.34.hex /dev/ttyUSB0
 ```
 
-### Troubleshooting
+#### Troubleshooting
 - On Windows, ensure the driver has correctly detected the USB-TTL
   adapter. In particular, PL2303 clones have trouble with the official
   Prolific driver.
@@ -135,3 +187,5 @@ then use stm32flash to do the programming (for v0.10 in this example):
   (R) is 10K; these can safely be connected to VCC/+V of 3.3V or 5V.
 
 ![Programming pullups](assets/programming_pullups.jpg)
+
+[artery-isp]: https://www.arterychip.com/download/TOOL/Artery_ISP_Programmer_V2.0.03.zip

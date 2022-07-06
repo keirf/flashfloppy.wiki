@@ -89,9 +89,6 @@ but features the new [KC30 rotary header][kc30].
 The first revision of this board is also missing the JC jumper
 location: PC interface mode can be specified only via FF.CFG.
 
-Artery Goteks can be programmed via USB-DFU using Artery-specific
-software. A full guide can be found on [msx.org][artery-dfu].
-
 ### Artery AT32F435
 
 Starting July 2022, the factory is supplying an enhanced MCU option:
@@ -106,11 +103,6 @@ This MCU is currently supplied on only one PCB type:
 earlier. Features the [KC30 rotary header][kc30]. The Motor signal
 can be passed through to the MCU by strapping MOR on the rear jumper
 block.
-
-Artery Goteks can be programmed via USB-DFU using Artery-specific
-software. A full guide can be found on [msx.org][artery-dfu], however
-note that you must use the `at435` HEX file supplied specifically for
-this new MCU type.
 
 ## Models to Avoid
 
@@ -133,5 +125,4 @@ model via JTAG, and header assignments.
 [issue-155]: https://www.github.com/keirf/flashfloppy/issues/155
 [issue-232]: https://www.github.com/keirf/flashfloppy/issues/232
 [pport]: https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/pheader.jpg
-[artery-dfu]: https://www.msx.org/forum/msx-talk/hardware/goteks-with-new-guts
 [kc30]: Hardware-Mods#kc30-rotary-header
