@@ -174,7 +174,7 @@ connecting the rotary encoder. See [below](#kc30-rotary-header).
 
 <img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/kc30.jpg">
 
-Recent [Artery-based Gotek models](Gotek-Compatibility#artery-mcus)
+Recent [Artery-based Gotek models](Gotek-Models#artery-at32f415)
 have a new rotary-encoder header halfway along the length of the
 board, on the opposite side to the display header. The pins, as
 pictured above, can be connected to a rotary encoder as follows:

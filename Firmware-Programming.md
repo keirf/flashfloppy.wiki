@@ -17,7 +17,7 @@ has a USB-C port.
 
 ### Update April 2021: New Artery Goteks
 
-The latest Goteks are using [Artery MCUs](Gotek-Compatibility#artery-mcus)
+The latest Goteks are using [Artery MCUs](Gotek-Models#artery-at32f415)
 which require Artery-specific DFU programming software. A full guide
 can be found on [msx.org][artery-dfu], or a video guide on
 [YouTube](http://www.youtube.com/watch?v=mvjgHGA9Gc8 "Artery USB DFU Programming").

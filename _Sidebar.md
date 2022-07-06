@@ -5,8 +5,7 @@
 - [Image Library](https://github.com/keirf/flashfloppy-images/blob/master/README.md)
 
 ## Installation
-- [Gotek Compatibility](Gotek-Compatibility)
-  - [Artery MCUs](Gotek-Compatibility#artery-mcus)
+- [Gotek Models](Gotek-Models)
 - [Firmware Programming](Firmware-Programming)
 - [Firmware Update](Firmware-Update)
 - [Hardware Mods](Hardware-Mods)

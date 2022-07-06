@@ -6,7 +6,7 @@
 
 1. [**Download**][3.34-zip] the ZIP file
 2. [**Program**](Firmware-Programming) a brand new
-   [Gotek](Gotek-Compatibility); or
+   [Gotek](Gotek-Models); or
 3. [**Update**](Firmware-Update) an existing install
 
 ## Stable vs Experimental

@@ -1,5 +1,5 @@
 **FlashFloppy** is a floppy-drive emulator for the ubiquitous
-[**Gotek**](Gotek-Compatibility) hardware. Connect to retro machines just
+[**Gotek**](Gotek-Models) hardware. Connect to retro machines just
 like a real floppy drive but use disk images on a modern USB stick!
 - Say goodbye to old and unreliable floppy disks
 - Download and play from the disk-image archives for your retro machines
@@ -21,8 +21,7 @@ terms](Redistribution).
 - [Image Library](https://github.com/keirf/flashfloppy-images/blob/master/README.md)
 
 ### Installation
-- [Gotek Compatibility](Gotek-Compatibility)
-  - [Artery MCUs](Gotek-Compatibility#artery-mcus)
+- [Gotek Models](Gotek-Models)
 - [Firmware Programming](Firmware-Programming)
 - [Firmware Update](Firmware-Update)
 - [Hardware Mods](Hardware-Mods)
