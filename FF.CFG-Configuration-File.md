@@ -109,12 +109,13 @@ Default values are marked by asterisk.
 
 - **motor-delay** = 0-1000 | ignore*
   - Milliseconds delay from motor-on to ready (or, ignore motor signal)
-  - Note that on a standard unmodified Gotek the motor signal is not physically
-    connected, and modifying this option will have no effect.
-    See [Hardware Mods](Hardware-Mods#motor-signal) to rectify this.
-  - Further note that most systems and software do not care about correct
-    motor emulation, and this option can be safely left at its default.
-  - If correct emulation is required, 200 is a sensible starting value.
+  - On most Goteks the motor signal is not physically
+    connected, and modifying this option will have no effect
+    - Model SFRKC30.AT4.35: Simply strap **MOR** on the rear jumper block
+    - Other models: See [Hardware Mods](Hardware-Mods#motor-signal)
+  - Most systems and software do not care about correct
+    motor emulation, and this option can be safely ignored
+  - If correct emulation is required, 200 is a sensible starting value
 
 - **chgrst** = step* | pa14 | delay-N
   - Select action which causes the Disk Changed (DSKCHG) signal to reset

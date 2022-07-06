@@ -26,11 +26,9 @@ To build the FlashFloppy firmware:
 
 ## Making a Debug Build
 
-FlashFloppy can be configured to emit debug logging via the same
-serial interface used for
-[serial programming](Firmware-Programming#method-1-serial-programming).
-Follow the above instructions but replace the final `make` line as
-follows:
+FlashFloppy can be configured to emit debug logging via the
+programming header's serial pins. Follow the above instructions but
+replace the final `make` line as follows:
 ```
  # make dist debug=y
 ```
