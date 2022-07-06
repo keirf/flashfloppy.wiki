@@ -1,12 +1,14 @@
 - [Board Layout](#board-layout)
 - [Speaker](#speaker)
-- [Select/Eject/Insert Button](#selectejectinsert-button)
-- [LCD Display](#lcd-display)
-- [OLED Display](#oled-display)
-- [On Screen Display (OSD)](#on-screen-display-osd)
-- [Rotary Encoder](#rotary-encoder)
-  - [KC30 Rotary Header](#kc30-rotary-header)
-- [Blackberry Trackball](#blackberry-trackball)
+- **Display:**
+  - [LCD Display](#lcd-display)
+  - [OLED Display](#oled-display)
+  - [On Screen Display (OSD)](#on-screen-display-osd)
+- **Input:**
+  - [Select/Eject/Insert Button](#selectejectinsert-button)
+  - [Rotary Encoder](#rotary-encoder)
+    - [KC30 Rotary Header](#kc30-rotary-header)
+  - [Blackberry Trackball](#blackberry-trackball)
 - [Motor Signal](#motor-signal)
 - [Disk Change Reset](#disk-change-reset)
 - [Enhanced Gotek](#enhanced-gotek)
@@ -52,18 +54,6 @@ This attaches to the Gotek at 5v, Ground and JB, all of which are
 available at header pins, and are easily connected or soldered to
 (see the [Board Layout](#board-layout), and note that the right-hand
 pin of the jumper row marked JB is Ground).
-
-## Select/Eject/Insert Button
-
-Also known simply as the Select button, FlashFloppy supports a third
-button in addition to the basic up/down controls. This should be a
-standard momentary microswitch, connected to the header pins JA.
-
-The button's effect depends on the current state of operation:
-- When selecting an image, the button will immediately select the
-  currently-selected image
-- When an image is inserted, the button will immediately eject it
-- When an image is ejected, the button will immediately insert it
 
 ## LCD Display
 
@@ -134,11 +124,27 @@ is connected in the same way as an OLED display. Indeed it can be connected
 
 ![Amiga OSD](assets/osd_amiga.jpg)
 
+## Select/Eject/Insert Button
+
+Also known simply as the Select button, FlashFloppy supports a third
+button in addition to the basic up/down controls. This should be a
+standard momentary microswitch, connected to the header pins JA.
+Note that if you have a rotary encoder, the third button is already
+integrated.
+
+The button's effect depends on the current state of operation:
+- When selecting an image, the button will immediately select the
+  currently-selected image
+- When an image is inserted, the button will immediately eject it
+- When an image is ejected, the button will immediately insert it
+
 ## Rotary Encoder
 
 As an alternative to using the up/down buttons you can instead connect
 a rotary encoder. The pictures below show how to connect it, either
-directly or via a PCB module (eg KY040).
+directly or via a PCB module (eg KY040). Newer Gotek models have an
+alternative [KC30 rotary header](#kc30-rotary-header) which you may
+use instead.
 
 When connecting via a PCB module, you may need to connect to 3.3v if
 the board has pull-up resistors mounted.
@@ -207,26 +213,26 @@ Here is a video demonstrating the trackball in action:
 
 ## Motor Signal
 
-The new [FF.CFG][ffcfg] `motor-delay` option allows for emulation of correct
+The [FF.CFG][ffcfg] `motor-delay` option allows for emulation of correct
 motor behaviour: the Gotek drive does not report it is 'ready' until some
 milliseconds after it is ordered to spin up the drive motor.
 
-However, standard Gotek does not internally connect to the motor signal, and
-the following modification is required to:
+To use this feature on board SFRKC30.AT4.35 all you need to do is
+strap **MOR** on the rear jumper block. Lucky you!
+
+However, most standard Gotek models do not internally connect the
+motor signal. For these the following modification is required to:
 1. Pull Gotek interface pin 16 up to 5v via a 1k resistor
 2. Connect Gotek interface pin 16 to STM32F105 pin 36 (PB15)
 
 STM32 pin 36 is connected to pin 5 of the unoccupied SPI Flash footprint
-on the Gotek PCB. This is the easiest point to solder a wire to, as shown
-below:
+on the Gotek PCB. The other end of this wire is soldered to pin 16 of
+the floppy header. A 1k resistor must also be soldered from pin 16 to
+the 5v rail. See pictures below (the resistor is hidden in heatshrink
+tubing).
 
-![Motor attachment top](assets/motor_top.jpg)
-
-The other end of this wire is soldered to pin 16 of the floppy header. A
-1k resistor must also be soldered from pin 16 to the 5v rail. See below
-(the resistor is hidden in heatshrink tubing):
-
-![Motor attachment bottom](assets/motor_bottom.jpg)
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/motor_top.jpg">
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/motor_bottom.jpg">
 
 ## Disk Change Reset
 
@@ -305,7 +311,7 @@ supported then the pull-up is still required, to avoid PA3 floating.
 
 ### Motor-On Signal
 
-FlashFloppy may in future use the motor-on signal to improve emulation
+FlashFloppy uses the motor-on signal to optionally improve emulation
 accuracy. To support this pin PA15 may be connected to the motor-on
 line (eg floppy pin 16) and pulled up by 1K to VCC (5v). If the
 motor-on signal is not supported then the pull-up is still required,
