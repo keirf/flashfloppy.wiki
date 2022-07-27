@@ -24,8 +24,12 @@ drivers by running the file **Artery_DFU_DriverInstall.exe** from the
 **Artery_DFU_DriverInstall** folder. After the drivers are installed,
 connect the Gotek via USB and run the programming utility
 **ArteryISPProgrammer.exe** from the **Artery ISP Programmer**
-folder. At the initial screen select **USB DFU** for the Port Type and
-check that the Gotek has been found:
+folder. Microsoft Defender may warn that the application is unrecognised:
+Select **More info** and **Run anyway**.
+
+Once started, if the initial screen is in Chinese, select **English**
+from the lower tab. Now select **USB DFU** for the Port Type
+and check that the Gotek has been found:
 
 <img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/artery_fp/002.jpg">
 
@@ -188,4 +192,4 @@ then use stm32flash to do the programming (for v0.10 in this example):
 
 ![Programming pullups](assets/programming_pullups.jpg)
 
-[artery-isp]: https://www.arterychip.com/download/TOOL/Artery_ISP_Programmer_V2.0.03.zip
+[artery-isp]: https://www.arterychip.com/download/TOOL/Artery_ISP_Programmer_V2.0.04.zip
