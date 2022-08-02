@@ -663,9 +663,28 @@ to the Yamaha's 24-way FFC connector. Please note you will need soldering
 experience and the risk of damage is high if you don't know what you're
 doing! To my knowledge no pre-made adapter kit exists.
 
+#### QX1
+
+Reported working as a Shugart drive (jumper at S0 only).
+
+#### QX3
+
+Requires connecting or jumpering
+the Motor signal. On SFRKC30AT4.35 you should strap jumper position **MOR**.
+On other Gotek models a [hardware modification](Hardware-Mods#motor-signal)
+is required. In addition you will require a jumper at location **S0** and
+the following line in FF.CFG:
+```
+motor-delay = 500
+```
+
 #### QX5FD
 
 Reported working as a Shugart drive (jumper at S0 only) using HFE image files.
+
+#### SY77
+
+Reported working as a Shugart drive (jumper at S0 only).
 
 #### SY99
 
