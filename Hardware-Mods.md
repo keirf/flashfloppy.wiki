@@ -245,6 +245,8 @@ it is necessary to connect the Disk Change Reset signal to the Gotek's
 microcontroller, and to configure support in FF.CFG:
 ```chgrst = pa14```
 
+**SFRKC30.AT2:** This Gotek model does not support Disk Change Reset.
+
 ### Physical Connection, Option 1
 
 Cut the ground traces to floppy header pin 1. Solder a jumper wire from
