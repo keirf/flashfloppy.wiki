@@ -27,6 +27,7 @@
 - [News](News)
 - [Redistribution](Redistribution)
 - [Project History](Project-History)
+- [Enhanced Gotek](Enhanced-Gotek)
 - [Building From Source](Building-From-Source)
 - [Facebook][facebook]
 
