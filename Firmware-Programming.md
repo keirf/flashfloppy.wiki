@@ -18,8 +18,11 @@ a wire to short the two leftmost pads on the programming header:
 
 <img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/artery_fp/001.jpg">
 
-Download the drivers and programming utility from the [Artery
-website][artery-isp]. Unpack the archive and install the
+Download the ISP drivers and programming utility from the [Artery
+website][artery-isp] via the **Resources** -> **Tools** -> **ISP** download
+link (described as *In-System-Programming tool supporting AT32 MCU*).
+
+Unpack the archive and install the
 drivers by running the file **Artery_DFU_DriverInstall.exe** from the
 **Artery_DFU_DriverInstall** folder. After the drivers are installed,
 connect the Gotek via USB and run the programming utility
@@ -192,4 +195,4 @@ then use stm32flash to do the programming (for v0.10 in this example):
 
 ![Programming pullups](assets/programming_pullups.jpg)
 
-[artery-isp]: https://www.arterychip.com/download/TOOL/Artery_ISP_Programmer_V2.0.04.zip
+[artery-isp]: https://www.arterytek.com/en/product/AT32F435.jsp
