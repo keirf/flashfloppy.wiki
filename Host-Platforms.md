@@ -682,6 +682,10 @@ motor-delay = 500
 
 Reported working as a Shugart drive (jumper at S0 only) using HFE image files.
 
+#### QY700
+
+Reported working as an IBMPC drive (jumpers at **S1** and **JC**).
+
 #### SY77
 
 Reported working as a Shugart drive (jumper at S0 only).
