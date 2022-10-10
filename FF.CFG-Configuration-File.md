@@ -267,6 +267,13 @@ Default values are marked by asterisk.
 - **nav-scroll-pause** = 0-65535 (300*)
   - LCD/OLED long filename pause before scroll starts during navigation (ms)
 
+- **osd-display-order** = default* | list-of-rows
+  - As **display-type**, but applies to the optional [On-Screen Display][ffosd]
+
+- **osd-columns** = 16-40 (40*)
+  - [On-Screen Display][ffosd] text columns
+  - Currently respected only when no LCD/OLED is found
+
 ### Miscellaneous:
 
 - **step-volume** = 0-20 (10*)
@@ -280,3 +287,5 @@ Default values are marked by asterisk.
 - **extend-image** = yes* | no
   - Automatically extend a truncated image file at mount/insert time
     - Applies to SSD, DSD, TRD images only
+
+[ffosd]: https://github.com/keirf/flashfloppy-osd
