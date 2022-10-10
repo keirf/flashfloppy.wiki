@@ -285,7 +285,7 @@ then be aware that this identification circuitry is missing, but for
 arcane reasons identification will typically happen to work as long as
 the Gotek has an image mounted when the Amiga boots. If you are having
 problems with your drive being identified, see
-[Forcing Drive Identification](#forcing-drive-identification) below.
+[Drive Identification](#drive-identification).
 
 ### High-Density Disks
 
@@ -295,8 +295,8 @@ with 1760kB formatted capacity. This enhancement required a customised
 and emit a special ID sequence to the Amiga when an HD disk is inserted.
 
 FlashFloppy supports this enhancement for 1760kB ADF images, but the
-high-density ID sequence must be [explicitly enabled in
-FF.CFG](#forcing-drive-identification).
+high-density ID sequence must be explicitly enabled in
+FF.CFG (see [Drive Identification](#drive-identification)).
 
 If using an Amiga external drive enclosure, please bear
 in mind that the enclosure's interface board usually emits a fixed
@@ -307,7 +307,7 @@ interface PCB:
 * Connect a jumper wire between internal connector pin 34 and external
   connector, pin 1.
 
-### Forcing Drive Identification
+### Drive Identification
 
 Amiga hosts expect a drive ID sequence from external and
 Amiga-high-density drives on pin 34 of the floppy interface when the
@@ -317,10 +317,10 @@ interface mode (`interface = shugart`) permanently attaches RDY
 to pin 34, regardless of motor.
 
 This default behaviour usually works fine:
-* Drive ID signalling is not a strict requirement for DF0
+* Drive ID signalling is not required for double-density DF0 operation
 * External drive enclosures often implement the drive-ID circuitry
 * A mounted disk image asserts RDY which happens to
-  match the Amiga ID sequence for a DD drive anyway
+  match the Amiga ID sequence for a double-density drive anyway
 
 However, there are a couple of cases where this default behaviour may
 *not* suffice:
@@ -328,19 +328,50 @@ However, there are a couple of cases where this default behaviour may
 * Using as an external drive with a passive interface cable, if
   FlashFloppy does not assert RDY during boot (eg. eject-at-power-on,
   no USB stick, or too slow to initialise)
-  
-In these cases FlashFloppy can be forced to emit the drive ID on pin
-34 at all times, replacing RDY, by adding `interface = amiga` to
-FF.CFG.
 
-When HD images are not being used, and when FlashFloppy is being used
-as DF0 or without problems as DF1-DF3, then it is best to use the
-default interface type (`interface = shugart`) as this gives more
-accurate behaviour on pin 34 in normal use while the drive motor is
-enabled. Exact emulation of pin 34 behaviour is not possible on
-unmodified Gotek hardware as the motor signal is not connected to
-Gotek's microcontroller. More accurate support, for modified or
-enhanced Gotek setups, may be implemented in future.
+In the above cases FlashFloppy can be configured to emulate the drive ID
+in several ways:
+
+#### 1. Basic identification (any Gotek)
+
+The following line in FF.CFG will force FlashFloppy to emit the drive ID 
+on pin 34 at all times:
+```
+interface = amiga
+```
+
+When high-density images are not being used, and when FlashFloppy is
+being used as DF0 or without problems as DF1-DF3, then the default
+interface type (`interface = shugart`) is preferred as this gives more
+accurate behaviour on pin 34 when the drive motor is on.
+
+#### 2. Accurate identification (AT32F435 Gotek)
+
+This method requires FlashFloppy running on an [AT32F435 microcontroller](Gotek-Models#microcontroller-options),
+an additional jumper strap at position **MOR**, and the following lines in FF.CFG:
+```
+interface = amiga
+motor-delay = 500
+```
+
+This correctly multiplexes ID and RDY signals onto pin 34 based on motor,
+synchronises the high-density ID signal to motor off, and
+emulates a realistic 500-millisecond delay from motor on to RDY.
+
+Unfortunately only
+AT32F435-based Goteks emulate these signals fast enough to benefit from
+this more accurate method.
+
+#### 3. External identification circuitry
+
+When `interface = amiga` is configured in FF.CFG, FlashFloppy outputs
+a density signal at jumper pin JC:
+* JC floats when a high-density disk is mounted
+* JC is LOW in all other cases
+
+This can be used by an external circuit (eg the [FZ-357
+circuit](http://jope.fi/drives/fz357/CHINON1.JPG) with some
+modifications) to generate pin 34 independently of FlashFloppy.
 
 ## DEC
 
