@@ -1,4 +1,4 @@
-FlashFloppy is directly compatible with any Gotek device with a 34-pin header,
+FlashFloppy is directly compatible with [most](#unsupported-models) Gotek devices with a 34-pin header.
 all of which share the SFR model prefix (eg SFR1M44-U100K,
 SFRM72-U100; though not all sellers mention the model name
 explicitly). Since the fixed-format (720kB vs 1.44MB) stock firmware is
@@ -121,6 +121,17 @@ for popular hardware additions.
 However, see [#232][issue-232] for discussion of how to program this
 model via JTAG, and header assignments.
 ![FDD-UDD U144K](assets/u144k.jpg)
+
+## Unsupported Models
+
+- Models containing CH32F103 chip will not work due to insufficient SRAM. See
+[issue #695](https://github.com/keirf/flashfloppy/issues/695).
+So far these are reported only in black case, with no display or buttons, and
+PCB model SFRC922D.
+
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/ch32_a.png">
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/ch32_b.png">
+
 
 [issue-155]: https://www.github.com/keirf/flashfloppy/issues/155
 [issue-232]: https://www.github.com/keirf/flashfloppy/issues/232
