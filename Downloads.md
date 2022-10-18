@@ -29,10 +29,10 @@ provide test feedback!
 - **4.0a**: [(Download)][v4.0a-zip] [(Notes)][v4.0a-notes]
 
 ### 3.x Stable-
-- **3.35**: [(Download)][v3.35-zip] [(Notes)][v3.35-notes]
-- **3.34**: [(Download)][v3.34-zip] [(Notes)][v3.34-notes]
-- **3.32**: [(Download)][v3.32-zip] [(Notes)][v3.32-notes]
-- **3.31**: [(Download)][v3.31-zip] [(Notes)][v3.31-notes]
+- **3.35**: [(Download)][3.35-zip] [(Notes)][3.35-notes]
+- **3.34**: [(Download)][3.34-zip] [(Notes)][3.34-notes]
+- **3.32**: [(Download)][3.32-zip] [(Notes)][3.32-notes]
+- **3.31**: [(Download)][3.31-zip] [(Notes)][3.31-notes]
 - **3.30**: [(Download)][v3.30-zip] [(Notes)][v3.30-notes]
 - **3.29**: [(Download)][v3.29-zip] [(Notes)][v3.29-notes]
 - **3.28**: [(Download)][v3.28-zip] [(Notes)][v3.28-notes]
