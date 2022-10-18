@@ -18,6 +18,9 @@ a wire to short the two leftmost pads on the programming header:
 
 <img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/artery_fp/001.jpg">
 
+The following instructions are for Windows. If you wish to program the
+firmware on Linux, see the [conclusion of #698][linux-art-prg].
+
 Download the ISP drivers and programming utility from the [Artery
 website][artery-isp] via the **Resources** -> **Tools** -> **ISP** download
 link (described as *In-System-Programming tool supporting AT32 MCU*).
@@ -196,3 +199,4 @@ then use stm32flash to do the programming (for v0.10 in this example):
 ![Programming pullups](assets/programming_pullups.jpg)
 
 [artery-isp]: https://www.arterytek.com/en/product/AT32F435.jsp
+[linux-art-prg]: https://github.com/keirf/flashfloppy/discussions/698#discussioncomment-3901428
