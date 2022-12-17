@@ -78,3 +78,21 @@ a card-detection switch which is open when a card is inserted, and
 closed when ejected. A switch with the opposite sense will require
 extra circuitry (eg. pull-up resistor and an open-drain MOSFET to
 invert the switch signal).
+
+### SD Card Hotplug
+
+Although FlashFloppy firmware supports SD hotplug, care must be taken
+in circuit design to safely handle hot insertion. When an SD card is
+inserted, there is a sudden and significant inrush current while the
+onboard capacitor is charged. This inrush can cause the 3.3v power
+rail to drop significantly for many microseconds: Sufficient to crash
+or lock up the FlashFloppy microcontroller!
+
+For references on how to solve this issue, please see:
+* Chan FatFS: ["Consideration to Bus Floating and Hot Insertion"](http://elm-chan.org/docs/mmc/mmc_e.html)
+* Arduino Forum: ["How much current is drawn on hot insertion?"](https://forum.arduino.cc/t/how-much-current-is-drawn-on-hot-insertion/306618)
+
+A reasonable alternative is to disallow hotplug, permitting SD card
+removal and insertion only while powered down. You should document
+this restriction if you do not design and test your board to support
+hotplug.
