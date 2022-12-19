@@ -724,15 +724,11 @@ Reported working as an IBMPC drive (jumpers at **S1** and **JC**).
 Reported working as an IBMPC drive (jumpers at **S1** and **JC**). IMG files
 on the USB drive need to be formatted using the RM1x Disk job menu.
 
-#### SY77
-
-Reported working as a Shugart drive (jumper at S0 only).
-
-#### SY99
+#### SY77, SY99
 
 Uses a 26-pin connector with integrated power, for which you will need
-an adapter to convert to 34-pin plus power. Jumpers are then required
-at MO and JC.
+an adapter to convert to 34-pin plus power. A jumper is then required
+at S0.
 
 [a1200_mod]: https://www.youtube.com/watch?v=G6fYOjTYvXM
 [amiga_cable]: https://www.ebay.co.uk/itm/272363110859
