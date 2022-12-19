@@ -719,6 +719,11 @@ Reported working as a Shugart drive (jumper at S0 only) using HFE image files.
 
 Reported working as an IBMPC drive (jumpers at **S1** and **JC**).
 
+#### RM1x
+
+Reported working as an IBMPC drive (jumpers at **S1** and **JC**). IMG files
+on the USB drive need to be formatted using the RM1x Disk job menu.
+
 #### SY77
 
 Reported working as a Shugart drive (jumper at S0 only).
