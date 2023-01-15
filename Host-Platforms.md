@@ -15,6 +15,7 @@
 - [IBM PS/2](#ibm-ps2)
 - [Kaypro](#kaypro)
 - [Memotech](#memotech)
+- [Microware](#microware)
 - [MSX](#msx)
 - [NEC PC-98](#nec-pc-98)
 - [Sharp](#sharp)
@@ -501,6 +502,15 @@ Memotech systems require the following options in FF.CFG:
 ```
 host = memotech         # auto-detect IMG layout
 index-suppression = no  # SDX/FDX require regular index pulses 
+```
+
+## Microware
+
+Microware OS-9 system requires jumper at **S0** and the following lines in
+FF.CFG. Emulation will work with 1.6MB IMG files.
+```
+interface = ibmpc
+host = akai
 ```
 
 ## MSX
