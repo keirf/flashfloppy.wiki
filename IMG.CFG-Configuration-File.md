@@ -85,6 +85,13 @@ The track-scope parameters are:
 - **bps** = 128 | 256 | 512 | 1024 | 2048 | 4096 | 8192
   - Data bytes per sector
   - **Mandatory** if **secs** is non-zero
+  - May be specified as a comma-separated list if sector sizes vary
+    - For example: *512,512,512,512,512,512,512,512,256*
+
+- **img_bps** = 0* | 128 | 256 | 512 | 1024 | 2048 | 4096 | 8192
+  - Bytes occupied per sector in the IMG file
+  - Smaller sectors will be padded
+  - Default is 0: Sectors occupy precisely their data size, no padding
 
 - **id** = 0-255 (1*)
   - ID of the first sector on each track
