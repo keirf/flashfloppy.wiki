@@ -211,6 +211,7 @@ Default values are marked by asterisk.
   - **lcd-CCxRR**: CCxRR backlit LCD with I2C backpack (CC=16-40, RR=02-04)
   - **oled-128xNN**: 128xNN I2C OLED (NN = 32 | 64)
     - **-rotate**: OLED view is rotated 180 degrees
+    - **-hflip**: OLED view is flipped horizontally
     - **-narrow[er]**: OLED view is restricted to Gotek display cutout
       - **-narrow**: 18 characters of 6x13 font
       - **-narrower**: 16 characters of 6x13 font
@@ -278,6 +279,11 @@ Default values are marked by asterisk.
 
 - **step-volume** = 0-20 (10*)
   - Speaker volume (connected at jumper JB) when drive heads are moved
+
+- **notify-volume** = 0-15[,slotnr] (0*)
+  - Speaker volume for insert, eject and slot-number notifications
+  - **slotnr**: Slot number is indicated by a sequence of beeps when an image is mounted
+    - Sequence of long beeps (each counting +5), followed by short beeps (each counting +1)
 
 - **da-report-version** = quoted-string
   - Report the specified version number to host software
