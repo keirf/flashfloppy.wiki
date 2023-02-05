@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy/assets/banner.jpg">
+
 **FlashFloppy** is a floppy-drive emulator for the ubiquitous
 [**Gotek**](Gotek-Models) hardware. Connect to retro machines just
 like a real floppy drive but use disk images on a modern USB stick!
