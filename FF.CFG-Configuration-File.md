@@ -207,6 +207,8 @@ Default values are marked by asterisk.
 ### Display:
 
 - **display-type** = auto* | lcd-CCxRR | oled-128xNN[-rotate][-narrow[er]]...
+  - No whitespace allowed between modifiers: Hyphen only!
+    - For example: *oled-128x64-rotate*
   - **auto**: Auto-detect (7-seg LED, LCD, OLED)
   - **lcd-CCxRR**: CCxRR backlit LCD with I2C backpack (CC=16-40, RR=02-04)
   - **oled-128xNN**: 128xNN I2C OLED (NN = 32 | 64)
@@ -232,6 +234,7 @@ Default values are marked by asterisk.
 - **display-order** = default* | list-of-rows
   - Text row ordering (and height) on LCD/OLED displays
   - Comma-separated list, one entry per LCD/OLED row, top to bottom
+    - No whitespace allowed between list values: Comma only!
   - Each list item is a digit plus optional height modifier: *[content-row][height]*
     - **content-row**: 0-3 selects specified content row, 7 selects a blank row
       - 0: Current image name
