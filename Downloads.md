@@ -1,35 +1,35 @@
-## Latest Releases
+## Latest FlashFloppy Release
 
-- **3.38 (Stable)**: [(Download)][3.38-zip] [(Notes)][3.38-notes]
-- **4.7a (Experimental)**: [(Download)][4.7a-zip] [(Notes)][4.7a-notes]
-(**WARNING:** Alpha release, may contain bugs!)
+**3.38 (Stable): [(Download)][3.38-zip] [(Notes)][3.38-notes]**
 
 1. [**Download**][3.38-zip] the ZIP file
 2. [**Program**](Firmware-Programming) a brand new
    [Gotek](Gotek-Models); or
 3. [**Update**](Firmware-Update) an existing install
 
-## Stable vs Experimental
+## Experimental Release
 
-- 3.x release series is well tested and has sufficient features for the
-majority of users.
+**4.7a (Experimental)**: [(Download)][4.7a-zip] [(Notes)][4.7a-notes]
+(**WARNING:** Alpha release, may contain bugs!)
+
+- 3.x release series is well tested and bug fixed.
 - 4.x is the development series containing major new
-features and design changes, including all-new asynchronous I/O handling.
+features and design changes.
 
-Use 4.x if you need or love the latest features, or you would like to
+Use 4.x only if you are prepared to find bugs, and to
 provide test feedback!
 
 ## Selected Old Releases
 
 ### 4.x Development
-- **4.6a**: [(Download)][v4.6a-zip] [(Notes)][v4.6a-notes]
+- **4.6a**: [(Download)][4.6a-zip] [(Notes)][4.6a-notes]
 - **4.4a**: [(Download)][v4.4a-zip] [(Notes)][v4.4a-notes]
 - **4.3a**: [(Download)][v4.3a-zip] [(Notes)][v4.3a-notes]
 - **4.2a**: [(Download)][v4.2a-zip] [(Notes)][v4.2a-notes]
 - **4.1a**: [(Download)][v4.1a-zip] [(Notes)][v4.1a-notes]
 - **4.0a**: [(Download)][v4.0a-zip] [(Notes)][v4.0a-notes]
 
-### 3.x Stable-
+### 3.x Stable
 - **3.37**: [(Download)][3.37-zip] [(Notes)][3.37-notes]
 - **3.36**: [(Download)][3.36-zip] [(Notes)][3.36-notes]
 - **3.35**: [(Download)][3.35-zip] [(Notes)][3.35-notes]
