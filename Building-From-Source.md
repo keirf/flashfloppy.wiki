@@ -24,18 +24,35 @@ To build the FlashFloppy firmware:
  # make dist
 ```
 
-## Making a Debug Build
-
-FlashFloppy can be configured to emit debug logging via the
-programming header's serial pins. Follow the above instructions but
-replace the final `make` line as follows:
+If you wish to build firmware incrementally, for example for development
+testing, then you can build all targets as follows (you can modify or
+remove the `-j8` parameter to adjust build parallelism):
 ```
- # make dist debug=y
+$ make -j8
 ```
 
-The default baud rate is 3Mbps. If this is too fast for your
-host you can reduce it (for example, to 115200) by modifying the
-definition of `BAUD` at the top of `src/console.c`.
+You will now find HEX files for flashing at:
+```
+out/<mcu>/<level>/<target>/target.hex
+<mcu> := at32f435 | stm32f105
+<level> := debug | logfile | prod
+<target> := floppy | io_test | quickdisk
+```
+
+You can flash the relevant HEX to your Gotek via
+serial or ST-Link. The `flash` and `ocd` build targets may be
+useful for automatically doing this on Linux, via
+serial adapter or OpenOCD/ST-Link.
+
+The debug targets log to the serial line at 3Mbps. If this is too fast
+for your host you can reduce it (for example, to 115200) by modifying
+the definition of `BAUD` at the top of `src/console.c`.
+
+For example, to build the AT32F435 firmware with debug logging, and
+automatically Flash an attached Gotek via ST-Link and OpenOCD:
+```
+$ make -j8 ocd target=at32f435/debug/floppy
+```
 
 ## Docker
 
