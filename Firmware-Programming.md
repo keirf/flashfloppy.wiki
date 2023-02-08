@@ -52,10 +52,10 @@ results. If everything goes well, the interface will look like this:
 <img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/artery_fp/004.jpg">
 
 Click **Back** and choose **Download to device**. Then click **Add** and select
-the appropriate HEX file from the Flashfloppy release archive (`3.34`
+the appropriate HEX file from the Flashfloppy release archive (`3.38`
 can be replaced by the latest version):
-* AT32F415 MCU: `flashfloppy-stm105-at415-3.34.hex`
-* AT32F435 MCU: `flashfloppy-at435-3.34.hex`
+* AT32F415 MCU: `flashfloppy-at415-st105-3.38.hex`
+* AT32F435 MCU: `flashfloppy-at435-3.38.hex`
 
 Optionally select the **Verify after download** option. Do not
 enable any read or write protections! The interface should now look
@@ -103,7 +103,7 @@ touching each other.
 #### Windows
 
 For more details watch the following Youtube video. **Note:** The
-required **flashfloppy-stm105-at415-\<ver\>.dfu** file is now included
+required **flashfloppy-at415-st105-\<ver\>.dfu** file is now included
 in the FlashFloppy distribution; there is no need to create it from
 the ***.hex** file and those steps can be skipped.
 
@@ -121,8 +121,8 @@ downloaded via your package manager (Linux), or Homebrew (on
 macOS). Programming is then as simple as (for v3.23 in this example):
 
 ```
-sudo dfu-util -a 0 -s :unprotect:force -D dfu/flashfloppy-stm105-at415-3.34.dfu
-sudo dfu-util -a 0 -D dfu/flashfloppy-stm105-at415-3.34.dfu
+sudo dfu-util -a 0 -s :unprotect:force -D dfu/flashfloppy-at415-st105-3.38.dfu
+sudo dfu-util -a 0 -D dfu/flashfloppy-at415-st105-3.38.dfu
 ```
 
 The first line is only needed if the Gotek Flash is read-protected (this
@@ -180,7 +180,7 @@ then use stm32flash to do the programming (for v0.10 in this example):
 
 ```
  # sudo stm32flash -k /dev/ttyUSB0
- # sudo stm32flash -vw hex/flashfloppy-stm105-at415-3.34.hex /dev/ttyUSB0
+ # sudo stm32flash -vw hex/flashfloppy-at415-st105-3.38.hex /dev/ttyUSB0
 ```
 
 #### Troubleshooting
