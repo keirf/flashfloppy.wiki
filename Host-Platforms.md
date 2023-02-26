@@ -422,6 +422,9 @@ chgrst = delay-3
 The *chgrst* line requires v3.3a or later: disk changes
 may not be detected reliably with earlier firmwares.
 
+**SD1:** Requires a jumper on S0 **only**. Standard Shugart interface
+(requires no configuration in FF.CFG).
+
 ## General Music (GEM)
 
 GEM systems using the 1.6MB high-density disk format require explicit
