@@ -566,7 +566,7 @@ the IMG.CFG file for more information.
 
 ### Variations
 
-**E-96, MT-200, MT-300**: Jumper at **S0** only, and
+**E-96, G-800, MT-200, MT-300**: Jumper at **S0** only, and
 `interface = jppc-hdout` in FF.CFG.
 
 **G-1000 Arranger**: Jumper at position **S1** only.
