@@ -580,6 +580,9 @@ FlashFloppy firmware has been tested working on these samplers. Follow
 the Quick Disk connection and installation instructions,
 and note that you require jumpers at locations **MO** and **JC**.
 
+**S-760**: Jumper at **S0** only, and 
+`interface = ibmpc-hdout` in FF.CFG.
+
 ## Sequential Circuits Prophet 3000
 
 Requires `host = akai` in FF.CFG for correct IMG layout detection.
