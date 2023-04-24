@@ -488,6 +488,8 @@ distributed with FlashFloppy. Copy this file to your USB stick.
 
 Korg synths require `host = akai` in FF.CFG for correct IMG layout detection.
 
+**Trinity**: Jumpers at positions **S1** and **JC**.
+
 ## KUKA
 
 KUKA KRC1 uses normal IBM-PC HD drives and PC-format disks. You should place
