@@ -490,6 +490,9 @@ Korg synths require `host = akai` in FF.CFG for correct IMG layout detection.
 
 **Trinity**: Jumpers at positions **S1** and **JC**.
 
+**Triton**: Jumper at position **S1** and `interface=ibmpc-hdout` in
+FF.CFG.
+
 ## KUKA
 
 KUKA KRC1 uses normal IBM-PC HD drives and PC-format disks. You should place
