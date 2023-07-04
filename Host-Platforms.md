@@ -710,6 +710,10 @@ It also requires the following line in FF.CFG:
 chgrst = pa14
 ```
 
+#### EX5
+
+Reported working as an IBMPC drive (jumpers at **S1** and **JC**).
+
 #### PSR-1700
 
 [Reported working][psr1700] with a custom adapter cable to interface
