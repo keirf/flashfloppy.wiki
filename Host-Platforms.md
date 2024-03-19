@@ -162,8 +162,8 @@ pin34 = dens
 interface = shugart
 ```
 
-#### S1100:
-S1100 sends a signal to the floppy drive on pin 2, hence this pin
+#### S1000, S1100:
+These hosts send a signal to the floppy drive on pin 2, hence this pin
 must be configured `nc`:
 ```
 interface = shugart
