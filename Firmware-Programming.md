@@ -10,11 +10,14 @@ is inside your Gotek: [Artery](#artery-microcontrollers), or
 ## Artery Microcontrollers
 
 To flash the Gotek you will need a special USB cable with USB-A
-connectors on both ends, or a USB-C to USB-A if your host has a USB-C
-port. Before connecting the USB cable you need to strap the Boot
-jumper to enter programming mode.
-As the jumper pins are not installed by default, you may need to use
-a wire to short the two leftmost pads on the programming header:
+connectors on both ends. If your host has only USB-C ports then a
+USB-C to USB-A cable *may* work but it is not expected that the USB-C
+port will provide power to such a cable; be prepared instead
+to attach an aforementioned USB-A-to-A cable via a hub.
+Before connecting the USB cable you need to strap the Boot
+jumper to enter programming mode.  As the jumper pins are not
+installed by default, you may need to use a wire to short the two
+leftmost pads on the programming header:
 
 <img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/artery_fp/001.jpg">
 
