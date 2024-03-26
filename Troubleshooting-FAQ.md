@@ -28,8 +28,9 @@ Amstrad CPC, Spectrum +3). Either way you fed 12 volts to the
 Gotek. It usually survives, but USB sticks are instantly killed.
 
 - **My Gotek doesn't seem to recognise jumper JC**
-  - If your Gotek is model SFRKC30.AT2 then it is missing jumper position
-JC. Instead you will need to specify IBM PC interface mode in FF.CFG.
+  - If your Gotek is model SFRKC30.AT2 then it may not have JC marked
+in the usual jumper position. In this case you
+will need to specify IBM PC interface mode in FF.CFG.
 
 - **I've tried everything! FlashFloppy isn't working right!**
   - Please make sure you try the following things:

@@ -23,9 +23,9 @@ the selection jumper at location S1 at the rear of the Gotek.
 An alternative method to specify the interface mode (Shugart or PC) is
 via the [FF.CFG file][ffcfg].
 
-**SFRKC30.AT2:** This Gotek model does not have JC marked in the usual
-jumper position. The only way to specify IBM PC interface mode is
-via FF.CFG.
+**SFRKC30.AT2:** This Gotek model may not have JC marked in the usual
+jumper position. In this case the only way to specify IBM PC interface
+mode is via FF.CFG.
 
 See [Host Platforms](Host-Platforms) for detailed instructions and
 troubleshooting for specific host systems.

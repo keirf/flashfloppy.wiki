@@ -18,9 +18,9 @@ Most modifications simply involve plugging new hardware add-ons into
 pin headers on the Gotek PCB. The PCB layout is summarised below. We
 will refer to this diagram for each hardware mod.
 
-**SFRKC30.AT2:** This Gotek model does not have JC marked in the usual
-jumper position. The only way to specify IBM PC interface mode is
-via FF.CFG.
+**SFRKC30.AT2:** This Gotek model may not have JC marked in the usual
+jumper position. In this case the only way to specify IBM PC interface
+mode is via FF.CFG.
 
 ![Board Layout](assets/pinout.png)
 
