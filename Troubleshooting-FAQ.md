@@ -18,7 +18,14 @@
   you have a short from jumper JA to ground. Check that jumpers are installed
   correctly at the rear of the Gotek. Also check the underside of the Gotek
   PCB for shorts (eg. solder blobs).
-  
+
+- **My Gotek will only display 'E31' or 'Error 31'**
+  - FlashFloppy does not recognise a valid image file. This can occur if you
+  mistakenly copy an old HXCSDFE.CFG file to your USB drive, which puts
+  FlashFloppy in [HxC compatibility mode](Initial-Setup#hxc-compatibility-mode).
+  Make sure you do not have this file present unless you want to use the
+  hosted file selector on Amiga, Atari ST, or Amstrad CPC.
+
 - **My Gotek does not recognise any USB stick that I insert, and then
 afterwards they all fail to work even in a PC**
   - You are feeding more than 5 volts power to the Gotek, and frying
