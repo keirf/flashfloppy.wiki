@@ -54,6 +54,10 @@ available at header pins, and are easily connected or soldered to
 (see the [Board Layout](#board-layout), and note that the right-hand
 pin of the jumper row marked JB is Ground).
 
+You can also download [design files](assets/buzzer_addon.zip) for an
+all-in-one buffered speaker, which you can submit to your preferred
+PCB manufacturer.
+
 ## LCD Display
 
 As an alternative to the Gotek 7-segment display, FlashFloppy supports
