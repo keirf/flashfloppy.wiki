@@ -121,6 +121,8 @@ for popular hardware additions.
 However, see [#232][issue-232] for discussion of how to program this
 model via JTAG, and header assignments.
 ![FDD-UDD U144K](assets/u144k.jpg)
+- **SFRA619**: Another Gotek variant with a different PCB layout.
+See [#531][issue-531] for some discussion.
 
 ## Unsupported Models
 
@@ -135,5 +137,6 @@ PCB model SFRC922D.
 
 [issue-155]: https://www.github.com/keirf/flashfloppy/issues/155
 [issue-232]: https://www.github.com/keirf/flashfloppy/issues/232
+[issue-531]: https://www.github.com/keirf/flashfloppy/issues/531
 [pport]: https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/pheader.jpg
 [kc30]: Hardware-Mods#kc30-rotary-header
