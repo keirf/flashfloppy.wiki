@@ -32,9 +32,13 @@ in FF.CFG; particularly useful on Gotek models missing that jumper location.
 
 ### Connecting to the Quick Disk Host
 
-Wiring is as follows. Note the conventional QD pin numbering and wire
-colours. However this may vary on some hosts (for example, Akai and Korg
-may number the pins in the opposite order, and use monochrome cabling).
+Wiring depends on whether the host has a 10-pin or 12-pin interface.
+All unmentioned Gotek pins can be left unconnected.
+
+**10-pin Interface:** Note the conventional pin numbering
+and wire colours. This may vary on some hosts; for example,
+Akai and Korg may number the pins in the opposite order, or use
+monochrome cabling.
 
 |QD Pin  |Wire Colour| QD Interface   |Gotek Pin|
 |--------|-----------|----------------|---------|
@@ -49,7 +53,25 @@ may number the pins in the opposite order, and use monochrome cabling).
 |   9    | White     | +5v (Power)    |  +5v    |
 |  10    | Black     | Ground (GND)   |  GND    |
 
-All other pins can be left unconnected.
+**12-pin Interface:**
+This alternative 12-pin Mitsumi arrangement is sometimes used. Some
+systems have these pins numbered in reverse (eg. Roland MT-100 and
+PR-100).
+
+|QD Pin  | QD Interface   |Gotek Pin|
+|--------|----------------|---------|
+|   1    | Ground (GND)   |  GND    |
+|   2    | +5v (Motor)    |  +5v    |
+|   3    | /Media Sw      |    2    |
+|   4    | Read Data      |   30    |
+|   5    | /Write Protect |   28    |
+|   6    | /Reset         |   20    |
+|   7    | /Ready         |   34    |
+|   8    | /Write Data    |   22    |
+|   9    | Write Gate     |   24    |
+|  10    | /Motor On      |   16    |
+|  11    | +5v (Power)    |  +5v    |
+|  12    | Ground (GND)   |  GND    |
 
 ### Using the Quick Disk Firmware
 
