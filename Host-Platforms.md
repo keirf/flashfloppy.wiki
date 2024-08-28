@@ -400,10 +400,14 @@ host = ensoniq
 ```
 
 The common EDE/EDA/EDS/EDT/EDV image formats are not directly supported
-by FlashFloppy. These can be converted to HFE or IMG format using HxC
-software. Notes:
+by FlashFloppy. These can be converted to HFE or IMG format using
+either the well-known [HxC software][hxc] or the free version of
+Chicken Systems' [Translator][transfree].
+
+Notes:
 * `host = ensoniq` is required in FF.CFG for IMG-format support
-* IMG format is not supported for Mirage or SQ-80 (ie. 880kB) formats
+  * Mirage and SQ-80 880kB IMG formats require use of
+  **examples/Host/Ensoniq/IMG.CFG**
 * IMG format is especially preferred for 1600kB HD disks
 
 **ASR, MR61, TS:** These series
@@ -760,3 +764,5 @@ at S0.
 [pcw-hack]: https://fabriziodivittorio.blogspot.com/2018/05/installazione-gotek-su-amstrad-pcw-9512.html
 [pcw-hw]: https://www.seasip.info/Unix/Joyce/hardware.pdf
 [psr1700]: https://github.com/keirf/flashfloppy/issues/421
+[hxc]: https://hxc2001.com/download/floppy_drive_emulator/HxCFloppyEmulator_soft_beta.zip
+[transfree]: https://www.chickensys.com/translatorfree
