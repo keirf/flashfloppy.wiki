@@ -2,6 +2,10 @@
 need to follow these steps.** Instead perform a [Firmware
 Update](Firmware-Update).
 
+**NOTE: Disconnect your Gotek's power and data cables before
+programming.** The only connection should be to your programming host
+via serial adapter or USB.
+
 The firmware programming process depends on which
 [type of microcontroller](Gotek-Models#microcontroller-options)
 is inside your Gotek: [Artery](#artery-microcontrollers), or
