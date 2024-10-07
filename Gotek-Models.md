@@ -112,7 +112,8 @@ block.
 - **DU26, TU26 suffix** (eg SFR1M44-DU26): Emulates a slimline laptop
   drive, and hence has 26-pin header with integrated power, rather
   than the required 34-pin header. However, see [#155][issue-155] for
-  one user's successful modifications to run FlashFloppy on a DU26.
+  users' successful modifications to run FlashFloppy on a DU26. There
+  is also a [recreated schematic and layout][26pingithub].
 - **FDD-UDD U144K**: A Gotek variant with 34-pin header but a completely
 different PCB layout with undocumented pin headers (see photo below).
 I strongly recommend to avoid this model as it cannot be programmed
@@ -140,3 +141,4 @@ PCB model SFRC922D.
 [issue-531]: https://www.github.com/keirf/flashfloppy/issues/531
 [pport]: https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/pheader.jpg
 [kc30]: Hardware-Mods#kc30-rotary-header
+[26pingithub]: https://www.github.com/liveboxandy/Gotek-SFRC2DB
