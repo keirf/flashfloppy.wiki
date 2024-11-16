@@ -13,6 +13,7 @@
 
 ## Usage
 - [Initial Setup](Initial-Setup)
+- [Image Navigation Modes](Image-Navigation-Modes)
 - [FF.CFG Configuration File](FF.CFG-Configuration-File)
 - [IMG.CFG Configuration File](IMG.CFG-Configuration-File)
 - [Host Platforms](Host-Platforms)
