@@ -1,6 +1,7 @@
 - [Physical Floppy-Drive Interface](#physical-floppy-drive-interface)
 - [USB Storage](#usb-storage)
 - [Theory of Operation](#theory-of-operation)
+- [Eject Menu](#eject-menu)
 - [Configuration Files](#configuration-files)
 
 ## Physical Floppy-Drive Interface
@@ -46,7 +47,40 @@ image is mounted or inserted while in this mode.
 - **Emulation:** A single disk image is mounted and inserted.
 Disk/track status is displayed.
 - **Eject:** Image is mounted but ejected. On an LCD/OLED display the
-eject menu is displayed.
+eject menu is displayed (see below).
+
+## Eject Menu
+When used with LCD, OLED or OSD, FlashFloppy provides a menu of options
+when entering eject mode by pressing the rotary encoder or both buttons
+(see [`twobutton-action`][ffcfg]).
+The currently-mounted disk is ejected all the while this menu is active;
+it's not readable by the host system at this time, and the emulated drive
+appears empty. You can navigate through the menu items
+by pressing up or down or using the rotary encoder. Pressing the encoder,
+or both buttons, executes the selected item.
+
+The available menu items are:
+- **Write Protection: ON/OFF**: Toggles write protection for the
+    currently selected image. The toggle is forgotten upon entering
+    navigation mode again: So make sure to use "Exit & re-insert" after
+    toggling!
+- **Copy**: Selects the current image for paste operation; doesn't perform
+    any persistent action immediately.
+- **Paste**: Pastes a copy of the via "Copy" selected image into the
+    current folder. A "0001" etc. suffix might be added if an image
+    with the same name already exists. This operation asks for
+    additional confirmation.
+- **Delete**: Deletes the currently selected image. This operation
+    asks for confirmation.
+- **Exit to selector**: Exits to navigation mode with no image
+    mounted or inserted. Note that, unless configured otherwise via
+    [`autoselect-file-secs`][ffcfg], navigation mode will auto-mount the
+    highlighted image after two seconds of inactivity.
+    Hence you may quickly find yourself back in emulation mode with a
+    disk image mounted and inserted.
+- **Exit & re-insert**: Exits to emulation mode, with the current image
+    immediately re-inserted into the emulated floppy drive.
+- **\*\*Eject Menu\*\***: Same as Exit & re-insert
 
 ## Configuration Files
 
