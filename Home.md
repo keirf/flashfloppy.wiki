@@ -28,6 +28,7 @@ terms](Redistribution).
 - [Firmware Update](Firmware-Update)
 - [Hardware Mods](Hardware-Mods)
 - [Quick Disk](Quick-Disk)
+- [Apple II](Apple-II)
 
 ### Usage
 - [Initial Setup](Initial-Setup)
