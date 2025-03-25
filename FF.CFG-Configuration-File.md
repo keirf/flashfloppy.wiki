@@ -289,7 +289,7 @@ Default values are marked by asterisk.
   - **slotnr**: Slot number is indicated by a sequence of beeps when an image is mounted
     - Sequence of long beeps (each counting +5), followed by short beeps (each counting +1)
 
-- **da-report-version** = quoted-string
+- **da-report-version** = quoted-string (""*)
   - Report the specified version number to host software
   - Empty string ("") means report the firmware version number
   - For example: da-report-version = "v3.0.0.0"
