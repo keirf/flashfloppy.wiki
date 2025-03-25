@@ -203,6 +203,7 @@ Default values are marked by asterisk.
 - **indexed-prefix** = quoted-string ("DSKA"*)
   - Prefix for image names in indexed navigation mode
   - Empty string ("") means no prefix
+  - The string must not be longer than seven characters.
  
 ### Display:
 
