@@ -1,8 +1,8 @@
 ## Latest FlashFloppy Release
 
-**3.43 (Stable): [(Download)][3.43-zip] [(Notes)][3.43-notes]**
+**3.44 (Stable): [(Download)][3.44-zip] [(Notes)][3.44-notes]**
 
-1. [**Download**][3.43-zip] the ZIP file
+1. [**Download**][3.44-zip] the ZIP file
 2. [**Program**](Firmware-Programming) a brand new
    [Gotek](Gotek-Models); or
 3. [**Update**](Firmware-Update) an existing install
@@ -30,6 +30,7 @@ provide test feedback!
 - **4.0a**: [(Download)][v4.0a-zip] [(Notes)][v4.0a-notes]
 
 ### 3.x Stable
+- **3.43**: [(Download)][3.43-zip] [(Notes)][3.43-notes]
 - **3.42**: [(Download)][3.42-zip] [(Notes)][3.42-notes]
 - **3.41**: [(Download)][3.41-zip] [(Notes)][3.41-notes]
 - **3.38**: [(Download)][3.38-zip] [(Notes)][3.38-notes]
@@ -124,6 +125,9 @@ You can also browse through all available releases [here][all].
 
 [v4.0a-zip]: https://github.com/keirf/flashfloppy/releases/download/v4.0a/flashfloppy-v4.0a.zip
 [v4.0a-notes]: https://github.com/keirf/flashfloppy/releases/tag/v4.0a
+
+[3.44-zip]: https://github.com/keirf/flashfloppy/releases/download/v3.44/flashfloppy-3.44.zip
+[3.44-notes]: https://github.com/keirf/flashfloppy/releases/tag/v3.44
 
 [3.43-zip]: https://github.com/keirf/flashfloppy/releases/download/v3.43/flashfloppy-3.43.zip
 [3.43-notes]: https://github.com/keirf/flashfloppy/releases/tag/v3.43
