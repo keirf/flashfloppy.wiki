@@ -2,6 +2,26 @@
 FlashFloppy features an alternative firmware emulating an Apple II
 drive.
 
+### SFRKC30.AT2 (QFN32) Goteks
+
+Special attention is needed for Gotek model SFRKC30.AT2, which uses a
+small QFN32 MCU, because the rotary-select pin at the [KC30
+header][kc30] is reassigned to the Apple II disk interface.
+
+* If using a rotary encoder the switch wire, marked SW
+on the [KC30 diagram][kc30], must be moved to the rearmost pin,
+closest to the floppy connector, of jumper position JA. All other
+rotary encoder wires should remain at the KC30 header.
+
+* You must use an alternative version of the update bootloader which
+knows that the rotary-select pin is reassigned, to avoid spuriously
+entering firmware-update mode at power on.
+The alternative bootloader is supplied in
+both DFU and HEX formats in the `alt/apple2/at2-bootloader` folder of
+the FlashFloppy distribution. You should [program][program] this
+bootloader before applying the Apple2 update file for the main
+firmware as instructed below.
+
 ### Programming the Apple II Firmware
 
 Follow steps for [Firmware Update](Firmware-Update) but use the update
@@ -32,8 +52,6 @@ The Apple II firmware requires a jumper at location **S0** only.
 Notes:
 * **IDC20:** Pins at the Apple II IDC 20-pin header
 * **DB19:** Pins at the Apple II D-sub 19-pin connector
-* **SFRKC30.AT2:** The rotary encoder select (push button) function is
-  unavoidably disabled on this Gotek model
 * **Developers only:** In a serial debug build of the firmware,
   signals PH0 and PH1 are moved respectively to
   [KC30 rotary header][kc30] pins DT (J8) and CLK
@@ -55,3 +73,4 @@ gw convert mydisk_po.hfe mydisk.po
 ```
 
 [kc30]: Hardware-Mods#kc30-rotary-header
+[program]: Firmware-Programming
