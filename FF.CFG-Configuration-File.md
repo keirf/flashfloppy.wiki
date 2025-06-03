@@ -279,6 +279,14 @@ Default values are marked by asterisk.
   - [On-Screen Display][ffosd] text columns
   - Currently respected only when no LCD/OLED is found
 
+### HFE Image Overrides:
+
+- **hfe-step** = 0-2 (0*)
+  - HFE step size. 0 means no override of HFE-image header flag.
+
+- **hfe-rpm** = 0-1023 (0*)
+  - HFE rotation speed. 0 means no override of HFE-image header field.
+
 ### Miscellaneous:
 
 - **step-volume** = 0-20 (10*)
