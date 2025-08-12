@@ -205,5 +205,5 @@ then use stm32flash to do the programming (for v0.10 in this example):
 
 ![Programming pullups](assets/programming_pullups.jpg)
 
-[artery-isp]: https://www.arterytek.com/en/product/AT32F435.jsp
+[artery-isp]: https://www.arterychip.com/en/product/AT32F435.jsp
 [linux-art-prg]: https://github.com/keirf/flashfloppy/discussions/698#discussioncomment-3901428
