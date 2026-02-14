@@ -29,8 +29,8 @@ The following instructions are for Windows. If you wish to program the
 firmware on Linux, see the [conclusion of #698][linux-art-prg].
 
 Download the ISP drivers and programming utility from the [Artery
-website][artery-isp] via the **Resources** -> **Tools** -> **ISP** download
-link (described as *In-System-Programming tool supporting AT32 MCU*).
+website][artery-isp] via the **Program and Debug** -> **ISP Programmer** download
+link.
 
 Unpack the archive and install the
 drivers by running the file **Artery_DFU_DriverInstall.exe** from the
@@ -205,5 +205,5 @@ then use stm32flash to do the programming (for v0.10 in this example):
 
 ![Programming pullups](assets/programming_pullups.jpg)
 
-[artery-isp]: https://www.arterychip.com/en/product/AT32F435.jsp
+[artery-isp]: https://www.arterychip.com/en/support/tools.jsp
 [linux-art-prg]: https://github.com/keirf/flashfloppy/discussions/698#discussioncomment-3901428
