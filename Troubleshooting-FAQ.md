@@ -74,8 +74,8 @@ will need to specify IBM PC interface mode in FF.CFG.
   release series.
   - If either or both of the latest firmwares do not display
   correctly, raise a ticket on the [issue tracker][issue-tracker], or
-  raise a question on the [Facebook group][facebook].
-
+  raise a question on [GitHub discussions][github] or [Discord][discord].
+  
 
 ## On Screen Display (OSD)
 
@@ -193,6 +193,7 @@ writes. Generally they are intended for archiving rather than emulation.
 [ff-blank]: https://github.com/keirf/flashfloppy-images/raw/master/Amiga/Blank_AmigaDOS.hfe
 [ff-lib]: https://github.com/keirf/flashfloppy-images/blob/master/README.md
 [issue-tracker]: https://github.com/keirf/flashfloppy/issues
-[facebook]: https://www.facebook.com/groups/flashfloppy/
+[github]: https://github.com/keirf/flashfloppy/discussions
+[discord]: https://discord.gg/DYjgsw9QKU
 [xcopy]: http://jope.fi/xcopy/
 [atk]: https://github.com/keirf/Amiga-Stuff/blob/master/README.md

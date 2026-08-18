@@ -31,6 +31,8 @@
 - [Project History](Project-History)
 - [Enhanced Gotek](Enhanced-Gotek)
 - [Building From Source](Building-From-Source)
-- [Facebook][facebook]
+- [GitHub][github]
+- [Discord][discord]
 
-[facebook]: https://www.facebook.com/groups/flashfloppy/
+[github]: https://github.com/keirf/flashfloppy/discussions
+[discord]: https://discord.gg/DYjgsw9QKU
