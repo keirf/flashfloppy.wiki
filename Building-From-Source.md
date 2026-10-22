@@ -39,21 +39,6 @@ out/<mcu>/<level>/<target>/target.hex
 <target> := floppy | io_test | quickdisk
 ```
 
-You can flash the relevant HEX to your Gotek via
-serial or ST-Link. The `flash` and `ocd` build targets may be
-useful for automatically doing this on Linux, via
-serial adapter or OpenOCD/ST-Link.
-
-The debug targets log to the serial line at 3Mbps. If this is too fast
-for your host you can reduce it (for example, to 115200) by modifying
-the definition of `BAUD` at the top of `src/console.c`.
-
-For example, to build the AT32F435 firmware with debug logging, and
-automatically Flash an attached Gotek via ST-Link and OpenOCD:
-```
-$ make -j8 ocd target=at32f435/debug/floppy
-```
-
 ## Docker
 
 Urban Jonnson has uploaded a Docker image which will create the
