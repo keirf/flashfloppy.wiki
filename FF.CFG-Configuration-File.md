@@ -258,6 +258,12 @@ Default values are marked by asterisk.
   - **sel**: Trigger on drive select
   - **no**: No automatic trigger
 
+- **show-filename-ext** = yes | *no | auto
+  - Show the image's file extension after its name on the LCD/OLED
+  - **auto**: Only when another image in the folder has the same name with a
+              different extension (or always, in a folder not sorted by
+              **folder-sort**)
+
 - **display-scroll-rate** = 100-65535 (200*)
   - LCD/OLED long filename scroll rate (ms per update)
   - Larger value means slower scroll
