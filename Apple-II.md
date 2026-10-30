@@ -59,17 +59,13 @@ Notes:
 ### Using the Apple II Firmware
 
 Usage is straightforward and very similar to the regular firmware.
-Apple II firmware currently supports only HFE images (**.HFE** file extension)
+Apple II firmware currently supports PO, DO, DSK and HFE image files.
 
-You can convert PO and DO files to HFE using the Greaseweazle
-command-line tool. For example:
+HFE image files must usually be encoded with the double-step flag.
+For example, to convert PO and DO files to HFE using the Greaseweazle
+command-line tool:
 ```
 gw convert mydisk.po mydisk_po.hfe::double_step
-```
-
-To convert a modified HFE image back to PO/DO:
-```
-gw convert mydisk_po.hfe mydisk.po
 ```
 
 [kc30]: Hardware-Mods#kc30-rotary-header

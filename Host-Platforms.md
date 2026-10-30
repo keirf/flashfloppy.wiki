@@ -6,6 +6,7 @@
 - [Amstrad CPC](#amstrad-cpc)
 - [Amstrad PCW](#amstrad-pcw)
 - [Amstrad PPC](#amstrad-ppc)
+- [Apple II](Apple-II)
 - [Atari ST](#atari-st)
 - [Commodore Amiga](#commodore-amiga)
 - [DEC](#dec)

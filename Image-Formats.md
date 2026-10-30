@@ -1,3 +1,4 @@
+**Standard Shugart firmware:**
 - ADF (Commodore Amiga)
 - ADM, ADL, ADF, DSD, SSD (Acorn DFS and ADFS)
 - ATR (Atari 8-bit)
@@ -17,3 +18,10 @@
 - VDK (Dragon)
 - HFE, HFEv3 (Universal)
 - XDF (FAT-based eXtended Disk Format, 3.5" HD 1840kB)
+
+**Apple II firmware:**
+- PO, DO, DSK (Apple II Raw Sector)
+- HFE, HFEv3 (Universal)
+
+**Quick Disk firmware:**
+- QD (Quick Disk Raw)
