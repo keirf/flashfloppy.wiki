@@ -25,8 +25,7 @@ leftmost pads on the programming header:
 
 <img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy//assets/artery_fp/001.jpg">
 
-The following instructions are for Windows. If you wish to program the
-firmware on Linux, see the [conclusion of #698][linux-art-prg].
+#### Windows
 
 Download the ISP drivers and programming utility from the [Artery
 website][artery-isp] via the **Program and Debug** -> **ISP Programmer** download
@@ -82,6 +81,28 @@ this:
 Programming is complete: You can disconnect the Gotek and remove the 
 programming jumper.
 
+#### Linux / Mac
+
+Jumper and connect the Gotek to your host using a suitable USB cable. 
+
+Programming requires the `dfu-util` command-line tool which can be
+downloaded via your package manager (Linux), or Homebrew (on
+macOS). Programming is then as simple as (for v3.44 in this example):
+
+```
+sudo dfu-util -a 0 -s :unprotect:force -D dfu/flashfloppy-at415-st105-3.44.dfu
+sudo dfu-util -a 0 -D dfu/flashfloppy-at415-st105-3.44.dfu
+```
+
+The first line is only needed if the Gotek Flash is read-protected (this
+is the case for factory-fresh Goteks). Since the `unprotect` command resets
+the Gotek, you may need to wait some seconds before issuing the second
+command, while the DFU device is re-enumerated.
+
+There are reports of some issues connecting as a DFU device to
+macOS. In some cases this can be solved by connecting via an external
+USB hub. See also the [conclusion of #698][linux-art-prg].
+
 ## STM32 Microcontrollers
 
 ### STM32 Method 1: USB Programming
@@ -125,11 +146,11 @@ Connect the Gotek to your host using a suitable USB cable.
 
 Programming requires the `dfu-util` command-line tool which can be
 downloaded via your package manager (Linux), or Homebrew (on
-macOS). Programming is then as simple as (for v3.23 in this example):
+macOS). Programming is then as simple as (for v3.44 in this example):
 
 ```
-sudo dfu-util -a 0 -s :unprotect:force -D dfu/flashfloppy-at415-st105-3.38.dfu
-sudo dfu-util -a 0 -D dfu/flashfloppy-at415-st105-3.38.dfu
+sudo dfu-util -a 0 -s :unprotect:force -D dfu/flashfloppy-at415-st105-3.44.dfu
+sudo dfu-util -a 0 -D dfu/flashfloppy-at415-st105-3.44.dfu
 ```
 
 The first line is only needed if the Gotek Flash is read-protected (this
